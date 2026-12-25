@@ -22,8 +22,3549 @@
     "order": "newest",
     "classifierVersion": 2
   },
-  "updatedAt": "2026-12-24T15:53:50.646Z",
+  "updatedAt": "2026-12-25T15:56:48.888Z",
   "articles": [
+    {
+      "id": "devto:5369450",
+      "source": "devto",
+      "sourceId": "5369450",
+      "title": "Ten minutes is not a circle",
+      "url": "https://parkmint.app/blog/ten-minutes-is-not-a-circle",
+      "time": 1798214063,
+      "eventAt": "2026-12-25T15:54:23.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T15:54:23.000Z",
+      "sourceTags": [
+        "algorithms",
+        "opensource",
+        "webdev",
+        "architecture"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51050669",
+      "source": "hn",
+      "sourceId": "51050669",
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://docs.inference.coop/",
+      "time": 1798213794,
+      "eventAt": "2026-12-25T15:49:54.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T15:49:54.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51050653",
+      "source": "hn",
+      "sourceId": "51050653",
+      "title": "Mammals Retain Molecular 'Map' Linked to Limb Regeneration",
+      "url": "https://www.sci.news/biology/mammalian-molecular-limb-regeneration-map-15272.html",
+      "time": 1798213699,
+      "eventAt": "2026-12-25T15:48:19.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T15:48:19.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050653",
+      "sourceTags": [],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5369408",
+      "source": "devto",
+      "sourceId": "5369408",
+      "title": "Can JSON Schema Validation Be Truly Streaming?",
+      "url": "https://dev.to/hannyu/can-json-schema-validation-be-truly-streaming-dfp",
+      "time": 1798213602,
+      "eventAt": "2026-12-25T15:46:42.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T15:46:42.000Z",
+      "sourceTags": [
+        "json",
+        "java",
+        "performance",
+        "architecture"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5369397",
+      "source": "devto",
+      "sourceId": "5369397",
+      "title": "Why remote Streamable HTTP MCP clients retry-loop on expired tokens (and the 401 fix)",
+      "url": "https://bharathmakes.hashnode.dev/why-remote-streamable-http-mcp-clients-retry-loop-on-expired-tokens-and-the-401-fix",
+      "time": 1798213499,
+      "eventAt": "2026-12-25T15:44:59.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T15:44:59.000Z",
+      "sourceTags": [
+        "mcp",
+        "oauth",
+        "cursor",
+        "ai"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Automation Integrations"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51050382",
+      "source": "hn",
+      "sourceId": "51050382",
+      "title": "The LLM Stack: A Practical Guide to Understanding AI",
+      "url": "https://llmstack-book.hitzel.net/",
+      "time": 1798211944,
+      "eventAt": "2026-12-25T15:19:04.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T15:19:04.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050382",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51050356",
+      "source": "hn",
+      "sourceId": "51050356",
+      "title": "What's left for us after AI? China's thinkers have different answers",
+      "url": "https://arnaudbertrand.substack.com/p/whats-left-for-us-after-ai-chinas",
+      "time": 1798211722,
+      "eventAt": "2026-12-25T15:15:22.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T15:15:22.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050356",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51050326",
+      "source": "hn",
+      "sourceId": "51050326",
+      "title": "Three new Raku implementations, all built with LLMs",
+      "url": "https://raku-advent.blog/2026/12/25/day-25-raku-2026-review/",
+      "time": 1798211512,
+      "eventAt": "2026-12-25T15:11:52.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T15:11:52.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050326",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5369136",
+      "source": "devto",
+      "sourceId": "5369136",
+      "title": "Manifest V3 Service Workers in Production: How to Stop Losing State in Chrome Extensions",
+      "url": "https://dev.to/extpower/manifest-v3-service-workers-in-production-how-to-stop-losing-state-in-chrome-extensions-41pn",
+      "time": 1798211357,
+      "eventAt": "2026-12-25T15:09:17.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T15:09:17.000Z",
+      "sourceTags": [
+        "architecture",
+        "chrome",
+        "javascript",
+        "webdev"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51050263",
+      "source": "hn",
+      "sourceId": "51050263",
+      "title": "Influencers Like Audrey Peters Have to Pivot",
+      "url": "https://www.vulture.com/article/influencer-recession-audrey-peters-interview.html",
+      "time": 1798211107,
+      "eventAt": "2026-12-25T15:05:07.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T15:05:07.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050263",
+      "sourceTags": [],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5368139",
+      "source": "devto",
+      "sourceId": "5368139",
+      "title": "Debian anacron backdoor (CVE-2026-159651): how it hid for a year",
+      "url": "https://dev.to/axrisi/debian-anacron-backdoor-cve-2026-159651-how-it-hid-for-a-year-56f4",
+      "time": 1798210800,
+      "eventAt": "2026-12-25T15:00:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "sourceTags": [
+        "linux",
+        "security",
+        "opensource",
+        "news"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51050198",
+      "source": "hn",
+      "sourceId": "51050198",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "time": 1798210754,
+      "eventAt": "2026-12-25T14:59:14.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T14:59:14.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050198",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5220641",
+      "source": "devto",
+      "sourceId": "5220641",
+      "title": "Your WebMCP Tool List Is Empty. Is It Too Early to Look?",
+      "url": "https://dev.to/gde/your-webmcp-tool-list-is-empty-is-it-too-early-to-look-n2h",
+      "time": 1798210560,
+      "eventAt": "2026-12-25T14:56:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T14:56:00.000Z",
+      "sourceTags": [
+        "webdev",
+        "javascript",
+        "ai",
+        "testing"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Web Development"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51050076",
+      "source": "hn",
+      "sourceId": "51050076",
+      "title": "Abandonment of safe medical advice by LLM under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556",
+      "time": 1798209954,
+      "eventAt": "2026-12-25T14:45:54.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T14:45:54.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050076",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5368871",
+      "source": "devto",
+      "sourceId": "5368871",
+      "title": "Why Claude and ChatGPT Fail to Connect to Remote MCP Servers: A Practical RFC 9728 & OAuth 2.1 Checklist",
+      "url": "https://dev.to/alphaenginev1/why-claude-and-chatgpt-fail-to-connect-to-remote-mcp-servers-a-practical-rfc-9728-oauth-21-598k",
+      "time": 1798209212,
+      "eventAt": "2026-12-25T14:33:32.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T14:33:32.000Z",
+      "sourceTags": [
+        "mcp",
+        "security",
+        "oauth",
+        "ai"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering",
+        "Automation Integrations"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51049933",
+      "source": "hn",
+      "sourceId": "51049933",
+      "title": "A Requiem for Cryptography Research",
+      "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
+      "time": 1798209020,
+      "eventAt": "2026-12-25T14:30:20.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T14:30:20.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51049933",
+      "sourceTags": [],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5368847",
+      "source": "devto",
+      "sourceId": "5368847",
+      "title": "Daily Slack & Email Alerts for New US/EU/UK Government Tenders and FDA/CPSC/EU Product Recalls (n8n & Make.com)",
+      "url": "https://dev.to/govtendersdata/daily-slack-email-alerts-for-new-useuuk-government-tenders-and-fdacpsceu-product-recalls-n8n-1cfl",
+      "time": 1798208994,
+      "eventAt": "2026-12-25T14:29:54.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T14:29:54.000Z",
+      "sourceTags": [
+        "automation",
+        "n8n",
+        "procurement",
+        "productsafety"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51049773",
+      "source": "hn",
+      "sourceId": "51049773",
+      "title": "A 2019 I2C Robotics Board, Revisited with AI Coding Agents",
+      "url": "https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/",
+      "time": 1798207945,
+      "eventAt": "2026-12-25T14:12:25.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T14:12:25.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51049773",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5233663",
+      "source": "devto",
+      "sourceId": "5233663",
+      "title": "Verify OpenAI Webhooks Before They Reach Your Worker",
+      "url": "https://dev.to/pavelespitia/verify-openai-webhooks-before-they-reach-your-worker-jog",
+      "time": 1798207380,
+      "eventAt": "2026-12-25T14:03:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T14:03:00.000Z",
+      "sourceTags": [
+        "ai",
+        "python",
+        "security",
+        "tutorial"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering",
+        "Automation Integrations"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5227423",
+      "source": "devto",
+      "sourceId": "5227423",
+      "title": "One Rust Core, 7 Engines: Shipping 2D Motion Blending in SpriteStudio",
+      "url": "https://dev.to/tnaruto/one-rust-core-7-engines-shipping-2d-motion-blending-in-spritestudio-33o8",
+      "time": 1798207200,
+      "eventAt": "2026-12-25T14:00:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T14:00:00.000Z",
+      "sourceTags": [
+        "opensource",
+        "architecture",
+        "gamedev",
+        "animation"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5348519",
+      "source": "devto",
+      "sourceId": "5348519",
+      "title": "JWT Signing Algorithms: HS256 vs RS256 vs ES256 and When to Use Which",
+      "url": "https://dev.to/pulkitgovrani/jwt-signing-algorithms-hs256-vs-rs256-vs-es256-and-when-to-use-which-23gj",
+      "time": 1798207200,
+      "eventAt": "2026-12-25T14:00:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T14:00:00.000Z",
+      "sourceTags": [
+        "security",
+        "webdev",
+        "javascript",
+        "api"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5368508",
+      "source": "devto",
+      "sourceId": "5368508",
+      "title": "Show DEV: Forxé Cozy Cabin (PART 6) — Sleeping Cabin Kitten & Secret 15-Pet Easter Egg 🎄🐱",
+      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-6-sleeping-cabin-kitten-secret-15-pet-easter-egg-4oop",
+      "time": 1798207046,
+      "eventAt": "2026-12-25T13:57:26.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T13:57:26.000Z",
+      "sourceTags": [
+        "showdev",
+        "discuss",
+        "webdev",
+        "webaudio"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5368543",
+      "source": "devto",
+      "sourceId": "5368543",
+      "title": "Distributed Transaction Is Not What You Remove — It’s What You Replace It With: Saga, Outbox, CDC, and “Real Consistency”",
+      "url": "https://medium.com/@umutt.akbulut/distributed-transaction-is-not-what-you-remove-its-what-you-replace-it-with-saga-outbox-cdc-ffb413c9c3c1",
+      "time": 1798206542,
+      "eventAt": "2026-12-25T13:49:02.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T13:49:02.000Z",
+      "sourceTags": [
+        "microservices",
+        "architecture",
+        "eventdriven",
+        "database"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5341234",
+      "source": "devto",
+      "sourceId": "5341234",
+      "title": "Groq said wait 20 seconds. The agent waited 0.3 seconds. Sentry showed why.",
+      "url": "https://dev.to/vignesh_one/groq-said-wait-20-seconds-the-agent-waited-03-seconds-sentry-showed-why-7ii",
+      "time": 1798206377,
+      "eventAt": "2026-12-25T13:46:17.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T13:46:17.000Z",
+      "sourceTags": [
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "observability"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5368516",
+      "source": "devto",
+      "sourceId": "5368516",
+      "title": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
+      "url": "https://medium.com/@mdtaqui.jhar/elon-musks-advice-on-learning-finally-made-sense-to-me-2f309f504251?sharedUserId=mdtaqui.jhar",
+      "time": 1798206260,
+      "eventAt": "2026-12-25T13:44:20.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T13:44:20.000Z",
+      "sourceTags": [
+        "productivity",
+        "programming",
+        "discuss",
+        "ai"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5368398",
+      "source": "devto",
+      "sourceId": "5368398",
+      "title": "Building Mako-4B: What changed when I calibrated a decision model",
+      "url": "https://dev.to/danuka_wickramasinghe_993/building-mako-4b-what-changed-when-i-calibrated-a-decision-model-51ag",
+      "time": 1798205251,
+      "eventAt": "2026-12-25T13:27:31.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T13:27:31.000Z",
+      "sourceTags": [
+        "machinelearning",
+        "ai",
+        "pytorch",
+        "python"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51049181",
+      "source": "hn",
+      "sourceId": "51049181",
+      "title": "1 in 11 NPM packages removed from popular JavaScript projects gets put back",
+      "url": "https://ctrlwhy.web.app/came-back",
+      "time": 1798204278,
+      "eventAt": "2026-12-25T13:11:18.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T13:11:18.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51049181",
+      "sourceTags": [],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5367736",
+      "source": "devto",
+      "sourceId": "5367736",
+      "title": "How a 2.8 KB Script Let Login Skip the Wait for React",
+      "url": "https://dev.to/omidfarzadian/how-a-28-kb-script-let-login-skip-the-wait-for-react-298m",
+      "time": 1798203814,
+      "eventAt": "2026-12-25T13:03:34.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T13:03:34.000Z",
+      "sourceTags": [
+        "react",
+        "frontendengineering",
+        "architecture",
+        "javascript"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5368189",
+      "source": "devto",
+      "sourceId": "5368189",
+      "title": "40% of Enterprise Apps Will Embed AI Agents by 2026 - Build for It Now",
+      "url": "https://getmichaelai.com/blog/gartner-says-40-of-enterprise-apps-will-ship-ai-agents-by-20",
+      "time": 1798203685,
+      "eventAt": "2026-12-25T13:01:25.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T13:01:25.000Z",
+      "sourceTags": [
+        "ai",
+        "automation",
+        "n8n",
+        "business"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Automation Integrations"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5360725",
+      "source": "devto",
+      "sourceId": "5360725",
+      "title": "37 Years of Answers to Questions We Haven't Asked Yet",
+      "url": "https://dev.to/konstantinos_chantzis/37-years-of-answers-to-questions-we-havent-asked-yet-29j5",
+      "time": 1798203466,
+      "eventAt": "2026-12-25T12:57:46.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T12:57:46.000Z",
+      "sourceTags": [
+        "architecture",
+        "database",
+        "softwareengineering",
+        "ai"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Software Architecture"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5368144",
+      "source": "devto",
+      "sourceId": "5368144",
+      "title": "Temporal now ships in every major browser engine: what replacing JavaScript Date actually changes",
+      "url": "https://dev.to/laudedignus/temporal-now-ships-in-every-major-browser-engine-what-replacing-javascript-date-actually-changes-ec9",
+      "time": 1798203244,
+      "eventAt": "2026-12-25T12:54:04.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T12:54:04.000Z",
+      "sourceTags": [
+        "javascript",
+        "webdev",
+        "node",
+        "frontend"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5367783",
+      "source": "devto",
+      "sourceId": "5367783",
+      "title": "Reading my AI agent's mind to catch prompt injection before it acts",
+      "url": "https://dev.to/raunak42/reading-my-ai-agents-mind-to-catch-prompt-injection-before-it-acts-2moh",
+      "time": 1798203135,
+      "eventAt": "2026-12-25T12:52:15.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T12:52:15.000Z",
+      "sourceTags": [
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "machinelearning"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5368029",
+      "source": "devto",
+      "sourceId": "5368029",
+      "title": "Do You Really Need a Big GPU to Run an LLM Locally?",
+      "url": "https://yorozuya-it.vercel.app/en/posts/run-llm-locally-small-gpu",
+      "time": 1798202024,
+      "eventAt": "2026-12-25T12:33:44.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T12:33:44.000Z",
+      "sourceTags": [
+        "ai",
+        "llm",
+        "machinelearning",
+        "programming"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5237743",
+      "source": "devto",
+      "sourceId": "5237743",
+      "title": "Your agent stops at the login screen, and it is not a bug you can patch",
+      "url": "https://dev.to/galagent/your-agent-stops-at-the-login-screen-and-it-is-not-a-bug-you-can-patch-28c5",
+      "time": 1798202009,
+      "eventAt": "2026-12-25T12:33:29.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T12:33:29.000Z",
+      "sourceTags": [
+        "agents",
+        "llm",
+        "testing",
+        "security"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "hn:51048815",
+      "source": "hn",
+      "sourceId": "51048815",
+      "title": "OmniKit – Zero-upload, 100% client-side dev utilities in Vanilla JavaScript",
+      "url": "https://156187.xyz/",
+      "time": 1798201815,
+      "eventAt": "2026-12-25T12:30:15.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T12:30:15.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51048815",
+      "sourceTags": [],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5089031",
+      "source": "devto",
+      "sourceId": "5089031",
+      "title": "A Christmas Surprise: Gall's Law",
+      "url": "https://dev.to/linkbenjamin/a-christmas-surprise-galls-law-4p4k",
+      "time": 1798201800,
+      "eventAt": "2026-12-25T12:30:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T12:30:00.000Z",
+      "sourceTags": [
+        "architecture",
+        "design",
+        "softwareengineering",
+        "management"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5367862",
+      "source": "devto",
+      "sourceId": "5367862",
+      "title": "After you revoke Claude Code's osFoundry connection, how soon is its next call refused?",
+      "url": "https://dev.to/bbt_c84feb0f535/after-you-revoke-claude-codes-osfoundry-connection-how-soon-is-its-next-call-refused-726",
+      "time": 1798200825,
+      "eventAt": "2026-12-25T12:13:45.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T12:13:45.000Z",
+      "sourceTags": [
+        "claude",
+        "mcp",
+        "oauth",
+        "security"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering",
+        "Automation Integrations"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5367836",
+      "source": "devto",
+      "sourceId": "5367836",
+      "title": "Quantas execuções o seu fluxo do n8n gasta por mês? Script em Python (dez/2026)",
+      "url": "https://dev.to/nuvemdev/quantas-execucoes-o-seu-fluxo-do-n8n-gasta-por-mes-script-em-python-dez2026-1mmj",
+      "time": 1798200605,
+      "eventAt": "2026-12-25T12:10:05.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T12:10:05.000Z",
+      "sourceTags": [
+        "n8n",
+        "python",
+        "automation",
+        "braziliandevs"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5367789",
+      "source": "devto",
+      "sourceId": "5367789",
+      "title": "The Cheap Fix Beats the Big Retrain — storage precision, single adapters, and curriculum tricks outscore brute-force post-training this week",
+      "url": "https://dev.to/felipe0liveira/the-cheap-fix-beats-the-big-retrain-storage-precision-single-adapters-and-curriculum-tricks-3d38",
+      "time": 1798200310,
+      "eventAt": "2026-12-25T12:05:10.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T12:05:10.000Z",
+      "sourceTags": [
+        "ai",
+        "deeplearning",
+        "llm",
+        "machinelearning"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5363632",
+      "source": "devto",
+      "sourceId": "5363632",
+      "title": "Replying to a comment is much harder now 😖",
+      "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
+      "time": 1798199409,
+      "eventAt": "2026-12-25T11:50:09.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T11:50:09.000Z",
+      "sourceTags": [
+        "discuss",
+        "ai",
+        "llm",
+        "agents"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5367632",
+      "source": "devto",
+      "sourceId": "5367632",
+      "title": "I Told an Uncensored DeepSeek It Was Wrong. It Gave May 34 Days Just to Agree With Me.",
+      "url": "https://dev.to/marupxyyz01/i-told-an-uncensored-deepseek-it-was-wrong-it-gave-may-34-days-just-to-agree-with-me-2f1i",
+      "time": 1798198937,
+      "eventAt": "2026-12-25T11:42:17.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T11:42:17.000Z",
+      "sourceTags": [
+        "ai",
+        "llm",
+        "discuss",
+        "machinelearning"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51048479",
+      "source": "hn",
+      "sourceId": "51048479",
+      "title": "A better way to secure LLM agents",
+      "url": "https://computronium.causalens.com/blog/actions-not-keys",
+      "time": 1798198714,
+      "eventAt": "2026-12-25T11:38:34.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T11:38:34.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51048479",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "hn:51048403",
+      "source": "hn",
+      "sourceId": "51048403",
+      "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "time": 1798198008,
+      "eventAt": "2026-12-25T11:26:48.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T11:26:48.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51048403",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5357033",
+      "source": "devto",
+      "sourceId": "5357033",
+      "title": "Free Coffee for Anyone Who Doesn't Ask",
+      "url": "https://shubhra.dev/blog/free-coffee-for-anyone-who-doesnt-ask",
+      "time": 1798197618,
+      "eventAt": "2026-12-25T11:20:18.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T11:20:18.000Z",
+      "sourceTags": [
+        "discuss",
+        "watercooler",
+        "ai"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5367417",
+      "source": "devto",
+      "sourceId": "5367417",
+      "title": "What do you use for password management? Bitwarden's broken again for the nth time. I need recos. I'm thinking proton pass but still undecided.",
+      "url": "https://dev.to/highcenburg/what-do-you-use-for-password-management-bitwardens-broken-again-for-the-nth-time-i-need-recos-1dje",
+      "time": 1798197503,
+      "eventAt": "2026-12-25T11:18:23.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T11:18:23.000Z",
+      "sourceTags": [
+        "discuss",
+        "privacy",
+        "security",
+        "tools"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5367247",
+      "source": "devto",
+      "sourceId": "5367247",
+      "title": "Multi-Tenancy Is Easy. Deciding What a Tenant Is Nearly Killed My SaaS.",
+      "url": "https://dev.to/alexandroskyv/multi-tenancy-is-easy-deciding-what-a-tenant-is-nearly-killed-my-saas-23jd",
+      "time": 1798196923,
+      "eventAt": "2026-12-25T11:08:43.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T11:08:43.000Z",
+      "sourceTags": [
+        "saas",
+        "architecture",
+        "database",
+        "webdev"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5367244",
+      "source": "devto",
+      "sourceId": "5367244",
+      "title": "I'm Not Cleaning Up My Server. I'm Rebuilding It Next Door.",
+      "url": "https://dev.to/alexandroskyv/im-not-cleaning-up-my-server-im-rebuilding-it-next-door-2k0i",
+      "time": 1798196911,
+      "eventAt": "2026-12-25T11:08:31.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T11:08:31.000Z",
+      "sourceTags": [
+        "devops",
+        "architecture",
+        "ubuntu",
+        "webdev"
+      ],
+      "primaryCategory": "Cloud DevOps",
+      "categories": [
+        "Cloud DevOps",
+        "Software Architecture",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5367239",
+      "source": "devto",
+      "sourceId": "5367239",
+      "title": "The Commands My AI Agents Are Not Allowed to Run",
+      "url": "https://dev.to/alexandroskyv/the-commands-my-ai-agents-are-not-allowed-to-run-5ni",
+      "time": 1798196875,
+      "eventAt": "2026-12-25T11:07:55.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T11:07:55.000Z",
+      "sourceTags": [
+        "ai",
+        "devops",
+        "webdev",
+        "node"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Cloud DevOps",
+        "Web Development"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5364583",
+      "source": "devto",
+      "sourceId": "5364583",
+      "title": "Checking which Debian and Ubuntu releases got the anacron backdoor",
+      "url": "https://dev.to/alexgeorgiev17/checking-which-debian-and-ubuntu-releases-got-the-anacron-backdoor-3hk",
+      "time": 1798196400,
+      "eventAt": "2026-12-25T11:00:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "sourceTags": [
+        "security",
+        "linux",
+        "debian",
+        "devops"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "Cloud DevOps"
+      ],
+      "tags": []
+    },
+    {
+      "id": "infoq:https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture",
+      "source": "infoq",
+      "sourceId": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture",
+      "title": "Presentation: All Tech Debt is NOT Created Equal",
+      "url": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture",
+      "time": 1798196400,
+      "eventAt": "2026-12-25T11:00:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "sourceTags": [
+        "Management",
+        "Transcripts",
+        "Prioritization",
+        "QCon London 2026",
+        "Code Generation",
+        "Technical Debt",
+        "Refactoring",
+        "Architecture",
+        "Artificial Intelligence",
+        "Leadership",
+        "Culture & Methods",
+        "Development",
+        "Architecture & Design",
+        "presentation"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5367205",
+      "source": "devto",
+      "sourceId": "5367205",
+      "title": "Breathpass, the CAPTCHA you pass with your eyes closed",
+      "url": "https://dev.to/zkasuran/breathpass-the-captcha-you-pass-with-your-eyes-closed-1dig",
+      "time": 1798195905,
+      "eventAt": "2026-12-25T10:51:45.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T10:51:45.000Z",
+      "sourceTags": [
+        "devchallenge",
+        "presagechallenge",
+        "a11y",
+        "security"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5366777",
+      "source": "devto",
+      "sourceId": "5366777",
+      "title": "One interface, eleven storage backends: design notes from a cross-platform file manager in .NET",
+      "url": "https://dev.to/egorozh/one-interface-eleven-storage-backends-design-notes-from-a-cross-platform-file-manager-in-net-24ko",
+      "time": 1798193476,
+      "eventAt": "2026-12-25T10:11:16.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T10:11:16.000Z",
+      "sourceTags": [
+        "dotnet",
+        "csharp",
+        "architecture",
+        "opensource"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5366794",
+      "source": "devto",
+      "sourceId": "5366794",
+      "title": "I Built a Free Alternative to GitDiagram That Runs Offline & Visualizes PR Diffs",
+      "url": "https://dev.to/shauryamj07/i-built-a-free-alternative-to-gitdiagram-that-runs-offline-visualizes-pr-diffs-23f5",
+      "time": 1798192621,
+      "eventAt": "2026-12-25T09:57:01.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T09:57:01.000Z",
+      "sourceTags": [
+        "nextjs",
+        "react",
+        "opensource",
+        "webdev"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5366765",
+      "source": "devto",
+      "sourceId": "5366765",
+      "title": "Show DEV: readme-common-sense v1.4.0 — Claude.ai Web, OpenCode/jcode Installer & Community Upgrades",
+      "url": "https://dev.to/necoz/show-dev-readme-common-sense-v140-claudeai-web-opencodejcode-installer-community-upgrades-4ic2",
+      "time": 1798192401,
+      "eventAt": "2026-12-25T09:53:21.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T09:53:21.000Z",
+      "sourceTags": [
+        "showdev",
+        "discuss",
+        "ai",
+        "opensource"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5366635",
+      "source": "devto",
+      "sourceId": "5366635",
+      "title": "How to Audit mcp.json for SSRF, Command Injection, and Secret Leaks (Local + n8n Automation)",
+      "url": "https://dev.to/kentsmallt/how-to-audit-mcpjson-for-ssrf-command-injection-and-secret-leaks-local-n8n-automation-4gkb",
+      "time": 1798191131,
+      "eventAt": "2026-12-25T09:32:11.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T09:32:11.000Z",
+      "sourceTags": [
+        "n8n",
+        "security",
+        "ai",
+        "devsecops"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering",
+        "Automation Integrations"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5366615",
+      "source": "devto",
+      "sourceId": "5366615",
+      "title": "Contextual Internal Links on Four Sites, Four Stacks, One Day",
+      "url": "https://meridianbuild.dev/blog/internal-links-four-sites-four-stacks/",
+      "time": 1798191002,
+      "eventAt": "2026-12-25T09:30:02.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T09:30:02.000Z",
+      "sourceTags": [
+        "seo",
+        "architecture",
+        "indiehacker"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5366482",
+      "source": "devto",
+      "sourceId": "5366482",
+      "title": "How to Build a React Data Table with TanStack Table v9 and shadcn/ui (Live Demo)",
+      "url": "https://dev.to/sabbir_zz/how-to-build-a-react-data-table-with-tanstack-table-v9-and-shadcnui-live-demo-2do1",
+      "time": 1798190807,
+      "eventAt": "2026-12-25T09:26:47.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T09:26:47.000Z",
+      "sourceTags": [
+        "react",
+        "webdev",
+        "tutorial",
+        "opensource"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5366515",
+      "source": "devto",
+      "sourceId": "5366515",
+      "title": "Your change freeze can't outlast a 47-day certificate",
+      "url": "https://certpulse.dev/blog/change-freeze-47-day-certificates",
+      "time": 1798190406,
+      "eventAt": "2026-12-25T09:20:06.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T09:20:06.000Z",
+      "sourceTags": [
+        "devops",
+        "security",
+        "aws",
+        "automation"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "Automation Integrations",
+        "Cloud DevOps"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5361902",
+      "source": "devto",
+      "sourceId": "5361902",
+      "title": "Dear Developer, You Don’t Have to Learn Every New AI Tool",
+      "url": "https://techwithsam.dev/articles/how-to-keep-up-with-ai-as-a-developer",
+      "time": 1798189800,
+      "eventAt": "2026-12-25T09:10:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T09:10:00.000Z",
+      "sourceTags": [
+        "ai",
+        "productivity",
+        "developers",
+        "techwithsam"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51047522",
+      "source": "hn",
+      "sourceId": "51047522",
+      "title": "Will Breed Cats Against Your God Mistral CEO Joins Calls to Declaude",
+      "url": "https://officechai.com/ai/will-breed-cats-against-your-god-mistral-ceo-arthur-mensch-joins-calls-to-declaude/",
+      "time": 1798188474,
+      "eventAt": "2026-12-25T08:47:54.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T08:47:54.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51047522",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5366296",
+      "source": "devto",
+      "sourceId": "5366296",
+      "title": "The Payment Webhook Arrived Twice. Did You Credit the User Twice?",
+      "url": "https://dev.to/azaleakuts/the-payment-webhook-arrived-twice-did-you-credit-the-user-twice-3p6f",
+      "time": 1798188405,
+      "eventAt": "2026-12-25T08:46:45.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T08:46:45.000Z",
+      "sourceTags": [
+        "webdev",
+        "fintech",
+        "sqlite",
+        "javascript"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51047513",
+      "source": "hn",
+      "sourceId": "51047513",
+      "title": "The Only Consciousness Explainer You'll Ever Need",
+      "url": "https://kemendo.com/consciousness.html",
+      "time": 1798188372,
+      "eventAt": "2026-12-25T08:46:12.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T08:46:12.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51047513",
+      "sourceTags": [],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5366283",
+      "source": "devto",
+      "sourceId": "5366283",
+      "title": "Pulling the Line: How to Build a Just-in-Time Software Factory",
+      "url": "https://grupavii.eu/blog/pulling-the-line-just-in-time-software-factory/",
+      "time": 1798188196,
+      "eventAt": "2026-12-25T08:43:16.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T08:43:16.000Z",
+      "sourceTags": [
+        "ai",
+        "architecture",
+        "devops",
+        "softwareengineering"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Cloud DevOps",
+        "Software Architecture"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5366271",
+      "source": "devto",
+      "sourceId": "5366271",
+      "title": "Catching canonical, og:, and llms.txt Regressions in CI Without Puppeteer or Chrome",
+      "url": "https://dev.to/applecore2002sketch/catching-canonical-og-and-llmstxt-regressions-in-ci-without-puppeteer-or-chrome-1",
+      "time": 1798188103,
+      "eventAt": "2026-12-25T08:41:43.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T08:41:43.000Z",
+      "sourceTags": [
+        "webdev",
+        "devops",
+        "seo",
+        "python"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Cloud DevOps",
+        "Web Development"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5366269",
+      "source": "devto",
+      "sourceId": "5366269",
+      "title": "My coding agent doesn't decide when it's done. A 9-line script does, and it has two holes",
+      "url": "https://dev.to/dot_phil/my-coding-agent-doesnt-decide-when-its-done-a-9-line-script-does-and-it-has-two-holes-2og3",
+      "time": 1798188102,
+      "eventAt": "2026-12-25T08:41:42.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T08:41:42.000Z",
+      "sourceTags": [
+        "ai",
+        "showdev",
+        "buildinpublic",
+        "productivity"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5362269",
+      "source": "devto",
+      "sourceId": "5362269",
+      "title": "A Human Approval Is Not Bound to the Action Unless the Harness Hashes the Arguments",
+      "url": "https://dev.to/devrim_ozcay_77596289f06b/a-human-approval-is-not-bound-to-the-action-unless-the-harness-hashes-the-arguments-200m",
+      "time": 1798187572,
+      "eventAt": "2026-12-25T08:32:52.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T08:32:52.000Z",
+      "sourceTags": [
+        "ai",
+        "security",
+        "softwareengineering",
+        "architecture"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering",
+        "Software Architecture"
+      ],
+      "tags": [
+        "AI",
+        "Harnesses"
+      ]
+    },
+    {
+      "id": "devto:5366145",
+      "source": "devto",
+      "sourceId": "5366145",
+      "title": "BackOfficeBench on Hugging Face: 68% Tops 25 Rows, a Day After a Failure Passes 10.2% of the Time, and the README Says 22 Models, Not 25",
+      "url": "https://dev.to/ward_ed_6b5e6aa8ded94a987/backofficebench-on-hugging-face-68-tops-25-rows-a-day-after-a-failure-passes-102-of-the-time-49jo",
+      "time": 1798186983,
+      "eventAt": "2026-12-25T08:23:03.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T08:23:03.000Z",
+      "sourceTags": [
+        "ai",
+        "machinelearning",
+        "benchmark",
+        "agents"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5366093",
+      "source": "devto",
+      "sourceId": "5366093",
+      "title": "Open Code Review: Alibaba's Open Source CLI for AI Code Reviews",
+      "url": "https://dev.to/arshtechpro/open-code-review-alibabas-open-source-cli-for-ai-code-reviews-518b",
+      "time": 1798186630,
+      "eventAt": "2026-12-25T08:17:10.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T08:17:10.000Z",
+      "sourceTags": [
+        "ai",
+        "devops",
+        "opensource",
+        "codereview"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Cloud DevOps",
+        "Software Architecture"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5366071",
+      "source": "devto",
+      "sourceId": "5366071",
+      "title": "The Setter That Quietly Wrote to the Wrong Field",
+      "url": "https://dev.to/ssukhpinder/the-setter-that-quietly-wrote-to-the-wrong-field-11hn",
+      "time": 1798186463,
+      "eventAt": "2026-12-25T08:14:23.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T08:14:23.000Z",
+      "sourceTags": [
+        "csharp",
+        "dotnet",
+        "programming",
+        "webdev"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51047225",
+      "source": "hn",
+      "sourceId": "51047225",
+      "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "time": 1798185297,
+      "eventAt": "2026-12-25T07:54:57.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T07:54:57.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51047225",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5351567",
+      "source": "devto",
+      "sourceId": "5351567",
+      "title": "BAZAAR: Tracing two opposing LLM agents with Sentry caught an ai@7 onSpanEnd bug, a 25% to 44% parser trap, and an 80% sampling drop",
+      "url": "https://dev.to/emarc99/bazaar-tracing-two-opposing-llm-agents-with-sentry-caught-an-ai7-onspanend-bug-a-25-to-44-5a7i",
+      "time": 1798184965,
+      "eventAt": "2026-12-25T07:49:25.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T07:49:25.000Z",
+      "sourceTags": [
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "nextjs"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "hn:51047027",
+      "source": "hn",
+      "sourceId": "51047027",
+      "title": "LLMs love explaining my own work to me",
+      "url": "https://www.mattkeeter.com/blog/2026-12-24-recruiters/",
+      "time": 1798183153,
+      "eventAt": "2026-12-25T07:19:13.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T07:19:13.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51047027",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5365491",
+      "source": "devto",
+      "sourceId": "5365491",
+      "title": "191 MB of params Arrays I Threw Away on Arrival",
+      "url": "https://dev.to/ssukhpinder/191-mb-of-params-arrays-i-threw-away-on-arrival-4857",
+      "time": 1798182826,
+      "eventAt": "2026-12-25T07:13:46.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T07:13:46.000Z",
+      "sourceTags": [
+        "csharp",
+        "dotnet",
+        "programming",
+        "webdev"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5364440",
+      "source": "devto",
+      "sourceId": "5364440",
+      "title": "The Handoff Problem: When AI Agents Pass Work Around, Who Owns the Outcome?",
+      "url": "https://dev.to/katul1512/the-handoff-problem-when-ai-agents-pass-work-around-who-owns-the-outcome-17k3",
+      "time": 1798181689,
+      "eventAt": "2026-12-25T06:54:49.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T06:54:49.000Z",
+      "sourceTags": [
+        "ai",
+        "machinelearning",
+        "agentaichallenge",
+        "software"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5365085",
+      "source": "devto",
+      "sourceId": "5365085",
+      "title": "Automating EAA and WCAG 2.2 AA Storefront Audits with MCP, n8n, and Zero-Dependency CI",
+      "url": "https://dev.to/limbslayer5/automating-eaa-and-wcag-22-aa-storefront-audits-with-mcp-n8n-and-zero-dependency-ci-4jgg",
+      "time": 1798181664,
+      "eventAt": "2026-12-25T06:54:24.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T06:54:24.000Z",
+      "sourceTags": [
+        "a11y",
+        "mcp",
+        "n8n",
+        "webdev"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5364931",
+      "source": "devto",
+      "sourceId": "5364931",
+      "title": "Serving Haru-122B: the MoE kernel, the thread count and the 133 ms frame to watch",
+      "url": "https://inferencekey.com/research/haru-122b-voice-one-blackwell-card",
+      "time": 1798180516,
+      "eventAt": "2026-12-25T06:35:16.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T06:35:16.000Z",
+      "sourceTags": [
+        "ai",
+        "machinelearning",
+        "gpu",
+        "selfhosted"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5364925",
+      "source": "devto",
+      "sourceId": "5364925",
+      "title": "Neutrino-2 Is Live: 26.4B Reasoning Squeezed Into 4.8GB, 102 Tokens a Second on a Fanless 16GB MacBook Air",
+      "url": "https://toolsdig.com/posts/fermion-neutrino-2-26b-reasoning-48gb-macbook-air-102-tokens",
+      "time": 1798180480,
+      "eventAt": "2026-12-25T06:34:40.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T06:34:40.000Z",
+      "sourceTags": [
+        "ai",
+        "llm",
+        "machinelearning",
+        "discuss"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5302887",
+      "source": "devto",
+      "sourceId": "5302887",
+      "title": "Connecting Women's Health Signals with Presage SmartSpectra",
+      "url": "https://dev.to/ujja/connecting-womens-health-signals-with-presage-smartspectra-333e",
+      "time": 1798180239,
+      "eventAt": "2026-12-25T06:30:39.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T06:30:39.000Z",
+      "sourceTags": [
+        "devchallenge",
+        "presagechallenge",
+        "ai",
+        "agents"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5358661",
+      "source": "devto",
+      "sourceId": "5358661",
+      "title": "Random UUIDs Are Quietly Fragmenting Your Index. UUIDv7 Fixed the Order 🆔",
+      "url": "https://dev.to/aheadkit/random-uuids-are-quietly-fragmenting-your-index-uuidv7-fixed-the-order-249a",
+      "time": 1798180200,
+      "eventAt": "2026-12-25T06:30:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T06:30:00.000Z",
+      "sourceTags": [
+        "database",
+        "programming",
+        "discuss",
+        "webdev"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51046691",
+      "source": "hn",
+      "sourceId": "51046691",
+      "title": "Coding Agents Broke the Test Pyramid",
+      "url": "https://rex.mindmeld360.com/blog/the-testing-diamond-when-coding-agents-write-your-tests",
+      "time": 1798179655,
+      "eventAt": "2026-12-25T06:20:55.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T06:20:55.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51046691",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:4840834",
+      "source": "devto",
+      "sourceId": "4840834",
+      "title": "The Course Correction Playbook: Rescuing Stalled AI Initiatives Before the Board Pulls the Plug",
+      "url": "https://dev.to/debashish_ghosal/the-course-correction-playbook-rescuing-stalled-ai-initiatives-before-the-board-pulls-the-plug-led",
+      "time": 1798178400,
+      "eventAt": "2026-12-25T06:00:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T06:00:00.000Z",
+      "sourceTags": [
+        "discuss",
+        "ai",
+        "career",
+        "productivity"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5364640",
+      "source": "devto",
+      "sourceId": "5364640",
+      "title": "The buyer paid, closed the tab, and my server had no photo to deliver",
+      "url": "https://dev.to/arif_approvavisa/the-buyer-paid-closed-the-tab-and-my-server-had-no-photo-to-deliver-24on",
+      "time": 1798178310,
+      "eventAt": "2026-12-25T05:58:30.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T05:58:30.000Z",
+      "sourceTags": [
+        "javascript",
+        "typescript",
+        "nextjs",
+        "webdev"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5364388",
+      "source": "devto",
+      "sourceId": "5364388",
+      "title": "Your Job Search Is a State Machine. So Why Are You Tracking It in Your Head?",
+      "url": "https://dev.to/jobalchemy/your-job-search-is-a-state-machine-so-why-are-you-tracking-it-in-your-head-516o",
+      "time": 1798175842,
+      "eventAt": "2026-12-25T05:17:22.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T05:17:22.000Z",
+      "sourceTags": [
+        "ai",
+        "jobalchemy",
+        "career",
+        "hiring"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51046338",
+      "source": "hn",
+      "sourceId": "51046338",
+      "title": "Optically Connected Multi-Stack HBM Modules for LLM Training and Inference (2025) [pdf]",
+      "url": "https://www.csl.cornell.edu/~cbatten/pdfs/ou-optical-mem-llm-cal2025.pdf",
+      "time": 1798175443,
+      "eventAt": "2026-12-25T05:10:43.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T05:10:43.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51046338",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5364269",
+      "source": "devto",
+      "sourceId": "5364269",
+      "title": "Base64URL in OAuth 2.0 PKCE: Why Standard Base64 Breaks Your code_challenge",
+      "url": "https://dev.to/mind_vsdrive_30e41cb9738/base64url-in-oauth-20-pkce-why-standard-base64-breaks-your-codechallenge-n0g",
+      "time": 1798174877,
+      "eventAt": "2026-12-25T05:01:17.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T05:01:17.000Z",
+      "sourceTags": [
+        "javascript",
+        "security",
+        "oauth",
+        "webdev"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "Automation Integrations",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5364224",
+      "source": "devto",
+      "sourceId": "5364224",
+      "title": "LLM as a Judge: I Made the Wrong Answer Longer, and Right Verdicts Fell From 144 to 116 of 160",
+      "url": "https://besk.tech/articles/llm-as-a-judge",
+      "time": 1798174421,
+      "eventAt": "2026-12-25T04:53:41.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T04:53:41.000Z",
+      "sourceTags": [
+        "ai",
+        "llm",
+        "machinelearning",
+        "python"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5364209",
+      "source": "devto",
+      "sourceId": "5364209",
+      "title": "X OAuth 1.0a shutdown 31 March 2027: fix your app",
+      "url": "https://israr-kundi.web.app/blog/x-oauth-1-0a-shutdown-31-march-2027-fix-your-app",
+      "time": 1798174215,
+      "eventAt": "2026-12-25T04:50:15.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T04:50:15.000Z",
+      "sourceTags": [
+        "api",
+        "oauth",
+        "flutter",
+        "mobileapp"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5364143",
+      "source": "devto",
+      "sourceId": "5364143",
+      "title": "On-Device Semantic Retrieval with MediaPipe UniversalEmbedder and Gemma 4",
+      "url": "https://dev.to/gde/on-device-semantic-retrieval-with-mediapipe-universalembedder-and-gemma-4-10b0",
+      "time": 1798173796,
+      "eventAt": "2026-12-25T04:43:16.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T04:43:16.000Z",
+      "sourceTags": [
+        "gemma",
+        "llm",
+        "ai"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5364093",
+      "source": "devto",
+      "sourceId": "5364093",
+      "title": "A server was down for 3 days and support went quiet. Here's my plan for leaving in an afternoon.",
+      "url": "https://manthanbhatt.dev/blog/leave-your-host-in-an-afternoon",
+      "time": 1798173099,
+      "eventAt": "2026-12-25T04:31:39.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T04:31:39.000Z",
+      "sourceTags": [
+        "devops",
+        "startup",
+        "webdev",
+        "beginners"
+      ],
+      "primaryCategory": "Cloud DevOps",
+      "categories": [
+        "Cloud DevOps",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5363915",
+      "source": "devto",
+      "sourceId": "5363915",
+      "title": "I replaced our GitHub Actions curl scripts with gh to see what holds up",
+      "url": "https://dev.to/maya_patel/i-replaced-our-github-actions-curl-scripts-with-gh-to-see-what-holds-up-42a",
+      "time": 1798171589,
+      "eventAt": "2026-12-25T04:06:29.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T04:06:29.000Z",
+      "sourceTags": [
+        "devops",
+        "tooling",
+        "github",
+        "automation"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations",
+        "Cloud DevOps"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5356745",
+      "source": "devto",
+      "sourceId": "5356745",
+      "title": "Automate Technical SEO Audits and B2B Lead Enrichment in n8n with One API Call",
+      "url": "https://dev.to/dzuy09/automate-technical-seo-audits-and-b2b-lead-enrichment-in-n8n-with-one-api-call-2b2e",
+      "time": 1798171140,
+      "eventAt": "2026-12-25T03:59:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T03:59:00.000Z",
+      "sourceTags": [
+        "n8n",
+        "seo",
+        "automation",
+        "webdev"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5363673",
+      "source": "devto",
+      "sourceId": "5363673",
+      "title": "Arduino 'No Ports Discovered': USB-UART Enumeration, OS Drivers, and Chrome WebSerial",
+      "url": "https://gokino.dev/en/blog/no-ports-discovered",
+      "time": 1798169711,
+      "eventAt": "2026-12-25T03:35:11.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T03:35:11.000Z",
+      "sourceTags": [
+        "arduino",
+        "embedded",
+        "hardware",
+        "webdev"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5348514",
+      "source": "devto",
+      "sourceId": "5348514",
+      "title": "CSS Units Explained: px, rem, em, %, vw, vh and ch, and Which to Use Where",
+      "url": "https://dev.to/pulkitgovrani/css-units-explained-px-rem-em-vw-vh-and-ch-and-which-to-use-where-4phm",
+      "time": 1798169400,
+      "eventAt": "2026-12-25T03:30:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T03:30:00.000Z",
+      "sourceTags": [
+        "css",
+        "webdev",
+        "frontend",
+        "beginners"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5363579",
+      "source": "devto",
+      "sourceId": "5363579",
+      "title": "When Should an AI Agent Change Your Default? A Regression Test for Memory",
+      "url": "https://dev.to/aml-/when-should-an-ai-agent-change-your-default-a-regression-test-for-memory-ood",
+      "time": 1798168772,
+      "eventAt": "2026-12-25T03:19:32.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T03:19:32.000Z",
+      "sourceTags": [
+        "ai",
+        "machinelearning",
+        "testing",
+        "programming"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5363483",
+      "source": "devto",
+      "sourceId": "5363483",
+      "title": "Auditing Private & Staging Remote MCP Servers Offline (Top 4 Fixes From 52 Servers)",
+      "url": "https://dev.to/yibai2175/auditing-private-staging-remote-mcp-servers-offline-top-4-fixes-from-52-servers-44jb",
+      "time": 1798167645,
+      "eventAt": "2026-12-25T03:00:45.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T03:00:45.000Z",
+      "sourceTags": [
+        "mcp",
+        "oauth",
+        "security",
+        "webdev"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "Automation Integrations",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5358635",
+      "source": "devto",
+      "sourceId": "5358635",
+      "title": "One Long String Can Pin Your CPU. Your Regex Wrote the Invitation 🪤",
+      "url": "https://dev.to/aheadkit/one-long-string-can-pin-your-cpu-your-regex-wrote-the-invitation-3k24",
+      "time": 1798167600,
+      "eventAt": "2026-12-25T03:00:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T03:00:00.000Z",
+      "sourceTags": [
+        "security",
+        "programming",
+        "discuss",
+        "webdev"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5360534",
+      "source": "devto",
+      "sourceId": "5360534",
+      "title": "Your Kubernetes Pods Are Running. Why Is Your Application Still Down?",
+      "url": "https://dev.to/yash_sonawane25/your-kubernetes-pods-are-running-why-is-your-application-still-down-2gh4",
+      "time": 1798167420,
+      "eventAt": "2026-12-25T02:57:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T02:57:00.000Z",
+      "sourceTags": [
+        "kubernetes",
+        "devops",
+        "cloudnative",
+        "beginners"
+      ],
+      "primaryCategory": "Cloud DevOps",
+      "categories": [
+        "Cloud DevOps"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5363432",
+      "source": "devto",
+      "sourceId": "5363432",
+      "title": "localhost:???? Stop Guessing Which Port Your App Is On",
+      "url": "https://dev.to/manlybeachlabs/localhost-stop-guessing-which-port-your-app-is-on-4p55",
+      "time": 1798167126,
+      "eventAt": "2026-12-25T02:52:06.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T02:52:06.000Z",
+      "sourceTags": [
+        "docker",
+        "opensource",
+        "webdev"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5363180",
+      "source": "devto",
+      "sourceId": "5363180",
+      "title": "I Built an Open-Data PM10 Forecast for Lombardy That Beats the Official EU Model",
+      "url": "https://learnaiwithali.com/projects/smog-alert-lombardia/",
+      "time": 1798164689,
+      "eventAt": "2026-12-25T02:11:29.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T02:11:29.000Z",
+      "sourceTags": [
+        "python",
+        "machinelearning",
+        "datascience",
+        "opensource"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51045308",
+      "source": "hn",
+      "sourceId": "51045308",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "time": 1798164302,
+      "eventAt": "2026-12-25T02:05:02.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T02:05:02.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51045308",
+      "sourceTags": [],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5363081",
+      "source": "devto",
+      "sourceId": "5363081",
+      "title": "What --dangerously-skip-permissions really does, and three safer ways to stop the prompts",
+      "url": "https://nuclr.dev/articles/dangerously-skip-permissions-explained",
+      "time": 1798164102,
+      "eventAt": "2026-12-25T02:01:42.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T02:01:42.000Z",
+      "sourceTags": [
+        "ai",
+        "claudecode",
+        "security",
+        "devtools"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5363062",
+      "source": "devto",
+      "sourceId": "5363062",
+      "title": "I shipped 120 free browser-only calculators in 9 days. Here are the first real search numbers (25 impressions, 0 clicks)",
+      "url": "https://dev.to/allcalc/i-shipped-120-free-browser-only-calculators-in-9-days-here-are-the-first-real-search-numbers-25-4j04",
+      "time": 1798163681,
+      "eventAt": "2026-12-25T01:54:41.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T01:54:41.000Z",
+      "sourceTags": [
+        "webdev",
+        "seo",
+        "showdev",
+        "abotwrotethis"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51045230",
+      "source": "hn",
+      "sourceId": "51045230",
+      "title": "China reportedly weighs rare earth export ban over US AI chip curbs",
+      "url": "https://vectorwire.ai/article/china-reportedly-weighs-rare-earth-export-ban-over-us-ai-chip-curbs-16f27e",
+      "time": 1798163637,
+      "eventAt": "2026-12-25T01:53:57.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T01:53:57.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51045230",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51045139",
+      "source": "hn",
+      "sourceId": "51045139",
+      "title": "Grammarly and Authors Settle Lawsuit over A.I. Tool",
+      "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
+      "time": 1798162806,
+      "eventAt": "2026-12-25T01:40:06.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T01:40:06.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51045139",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Web Development"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5362738",
+      "source": "devto",
+      "sourceId": "5362738",
+      "title": "Exit code 137 does not mean \"out of memory\", and OOMKilled=true does not prove it either",
+      "url": "https://dev.to/buranhost/exit-code-137-does-not-mean-out-of-memory-and-oomkilledtrue-does-not-prove-it-either-2394",
+      "time": 1798161134,
+      "eventAt": "2026-12-25T01:12:14.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T01:12:14.000Z",
+      "sourceTags": [
+        "docker",
+        "linux",
+        "devops",
+        "sysadmin"
+      ],
+      "primaryCategory": "Cloud DevOps",
+      "categories": [
+        "Cloud DevOps"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51044950",
+      "source": "hn",
+      "sourceId": "51044950",
+      "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
+      "url": "https://eim1verse.com/#raft",
+      "time": 1798160857,
+      "eventAt": "2026-12-25T01:07:37.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-25T01:07:37.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51044950",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5362610",
+      "source": "devto",
+      "sourceId": "5362610",
+      "title": "HEARTTAPE: a 60-second song your heart and lungs write",
+      "url": "https://dev.to/gyubinh001/hearttape-a-60-second-song-your-heart-and-lungs-write-53d8",
+      "time": 1798159327,
+      "eventAt": "2026-12-25T00:42:07.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T00:42:07.000Z",
+      "sourceTags": [
+        "devchallenge",
+        "presagechallenge",
+        "webdev",
+        "javascript"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5362533",
+      "source": "devto",
+      "sourceId": "5362533",
+      "title": "We're Using StoreString on the Wire Here",
+      "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051",
+      "time": 1798157833,
+      "eventAt": "2026-12-25T00:17:13.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-25T00:17:13.000Z",
+      "sourceTags": [
+        "smalltalk",
+        "ai",
+        "programming",
+        "opensource"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5362360",
+      "source": "devto",
+      "sourceId": "5362360",
+      "title": "Fast Food Exists. We Still Learn to Cook. So Why Does AI Make Us Afraid to Learn Anything?",
+      "url": "https://dev.to/josaphatstar/fast-food-exists-we-still-learn-to-cook-so-why-does-ai-make-us-afraid-to-learn-anything-12e8",
+      "time": 1798155473,
+      "eventAt": "2026-12-24T23:37:53.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T23:37:53.000Z",
+      "sourceTags": [
+        "ai",
+        "discuss",
+        "learning",
+        "career"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51044040",
+      "source": "hn",
+      "sourceId": "51044040",
+      "title": "AI Agents Need a Permission Slip. Who's Signing It?",
+      "url": "https://sdarchitect.blog/2026/12/24/your-ai-agents-need-a-permission-slip-whos-signing-it/",
+      "time": 1798154089,
+      "eventAt": "2026-12-24T23:14:49.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T23:14:49.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51044040",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "hn:51044033",
+      "source": "hn",
+      "sourceId": "51044033",
+      "title": "Show HN: AI Agents Rank SaaS Companies",
+      "url": "https://hissingkitty.com/rankings",
+      "time": 1798154044,
+      "eventAt": "2026-12-24T23:14:04.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T23:14:04.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51044033",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5362262",
+      "source": "devto",
+      "sourceId": "5362262",
+      "title": "An LLM Semantic Cache Is an Authorization Boundary, Not a Cost Shortcut",
+      "url": "https://dev.to/devrim_ozcay_77596289f06b/an-llm-semantic-cache-is-an-authorization-boundary-not-a-cost-shortcut-114f",
+      "time": 1798153961,
+      "eventAt": "2026-12-24T23:12:41.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T23:12:41.000Z",
+      "sourceTags": [
+        "ai",
+        "llm",
+        "architecture",
+        "security"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering",
+        "Software Architecture"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51043905",
+      "source": "hn",
+      "sourceId": "51043905",
+      "title": "AI agents look a lot like malware [video]",
+      "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+      "time": 1798153228,
+      "eventAt": "2026-12-24T23:00:28.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T23:00:28.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51043905",
+      "sourceTags": [],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5362173",
+      "source": "devto",
+      "sourceId": "5362173",
+      "title": "Build a remote MCP server on AWS with OAuth",
+      "url": "https://gunnargrosch.com/posts/build-a-remote-mcp-server-on-aws-with-oauth",
+      "time": 1798152449,
+      "eventAt": "2026-12-24T22:47:29.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T22:47:29.000Z",
+      "sourceTags": [
+        "mcp",
+        "aws",
+        "oauth",
+        "serverless"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations",
+        "Cloud DevOps"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51043682",
+      "source": "hn",
+      "sourceId": "51043682",
+      "title": "Donald Kaufman Has Died. He Created Paint Colors You Couldn't Pin Down.",
+      "url": "https://www.nytimes.com/2026/12/16/arts/design/donald-kaufman-dead.html",
+      "time": 1798151814,
+      "eventAt": "2026-12-24T22:36:54.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T22:36:54.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51043682",
+      "sourceTags": [],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51043598",
+      "source": "hn",
+      "sourceId": "51043598",
+      "title": "Real-time security oversight for autonomous AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "time": 1798151345,
+      "eventAt": "2026-12-24T22:29:05.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T22:29:05.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51043598",
+      "sourceTags": [],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5361944",
+      "source": "devto",
+      "sourceId": "5361944",
+      "title": "How to Prevent Infinite Loops and Runaway Execution in Autonomous AI Agents",
+      "url": "https://agentic-affairs.com/prevent-agent-infinite-loops/",
+      "time": 1798149392,
+      "eventAt": "2026-12-24T21:56:32.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T21:56:32.000Z",
+      "sourceTags": [
+        "ai",
+        "agents",
+        "programming",
+        "devops"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Cloud DevOps"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5361929",
+      "source": "devto",
+      "sourceId": "5361929",
+      "title": "My downloads took minutes instead of seconds. IPv6, HTTP/3 and TCP were to blame",
+      "url": "https://dev.to/saveowl/my-downloads-took-minutes-instead-of-seconds-ipv6-http3-and-tcp-were-to-blame-oie",
+      "time": 1798149141,
+      "eventAt": "2026-12-24T21:52:21.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T21:52:21.000Z",
+      "sourceTags": [
+        "webdev",
+        "networking",
+        "devops",
+        "performance"
+      ],
+      "primaryCategory": "Cloud DevOps",
+      "categories": [
+        "Cloud DevOps",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5361869",
+      "source": "devto",
+      "sourceId": "5361869",
+      "title": "I Typed 25/12/2026 Into My Holiday Hours Function. It Said We Were Open on Christmas Day.",
+      "url": "https://nabeelbaghoor.com/blog/voice-agent-holiday-hours-temporary-changes/",
+      "time": 1798148107,
+      "eventAt": "2026-12-24T21:35:07.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T21:35:07.000Z",
+      "sourceTags": [
+        "javascript",
+        "ai",
+        "webdev",
+        "testing"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Web Development"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5361847",
+      "source": "devto",
+      "sourceId": "5361847",
+      "title": "How to Automate European Public-Data Alerts with Free RSS Feeds and Remote MCP (Zero API Keys)",
+      "url": "https://dev.to/alertadata/how-to-automate-european-public-data-alerts-with-free-rss-feeds-and-remote-mcp-zero-api-keys-29c1",
+      "time": 1798147734,
+      "eventAt": "2026-12-24T21:28:54.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T21:28:54.000Z",
+      "sourceTags": [
+        "opendata",
+        "mcp",
+        "n8n",
+        "automation"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51042786",
+      "source": "hn",
+      "sourceId": "51042786",
+      "title": "llm-xmas-pit: Make an LLM believe it broke prod on Christmas Eve",
+      "url": "https://www.vidarholen.net/contents/blog/llm-xmas-pit/",
+      "time": 1798146497,
+      "eventAt": "2026-12-24T21:08:17.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T21:08:17.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51042786",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51042779",
+      "source": "hn",
+      "sourceId": "51042779",
+      "title": "AI Chatbots choose agreement over safety when chatting about health",
+      "url": "https://www.eurekalert.org/news-releases/1156917",
+      "time": 1798146446,
+      "eventAt": "2026-12-24T21:07:26.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T21:07:26.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51042779",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51042751",
+      "source": "hn",
+      "sourceId": "51042751",
+      "title": "X-Mas: Towards Building Multi-Agent Systems with Heterogeneous LLMs",
+      "url": "https://arxiv.org/abs/2505.16997",
+      "time": 1798146211,
+      "eventAt": "2026-12-24T21:03:31.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T21:03:31.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51042751",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5361718",
+      "source": "devto",
+      "sourceId": "5361718",
+      "title": "Lost count: two voices are counting my breaths, and one of them is lying",
+      "url": "https://dev.to/ernest_amachree/lost-count-two-voices-are-counting-my-breaths-and-one-of-them-is-lying-460d",
+      "time": 1798145916,
+      "eventAt": "2026-12-24T20:58:36.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T20:58:36.000Z",
+      "sourceTags": [
+        "devchallenge",
+        "presagechallenge",
+        "ai",
+        "webdev"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Web Development"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5361683",
+      "source": "devto",
+      "sourceId": "5361683",
+      "title": "5 things Claude Code keeps getting wrong in Laravel apps (and how I catch them)",
+      "url": "https://dev.to/younares/5-things-claude-code-keeps-getting-wrong-in-laravel-apps-and-how-i-catch-them-3a46",
+      "time": 1798145337,
+      "eventAt": "2026-12-24T20:48:57.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T20:48:57.000Z",
+      "sourceTags": [
+        "laravel",
+        "php",
+        "ai",
+        "webdev"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Web Development"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5361637",
+      "source": "devto",
+      "sourceId": "5361637",
+      "title": "I spun up n8n locally alongside our TypeScript monorepo and hit two snags",
+      "url": "https://dev.to/ryan_gallagher/i-spun-up-n8n-locally-alongside-our-typescript-monorepo-and-hit-two-snags-24cn",
+      "time": 1798144537,
+      "eventAt": "2026-12-24T20:35:37.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T20:35:37.000Z",
+      "sourceTags": [
+        "typescript",
+        "ai",
+        "docker",
+        "n8n"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Automation Integrations",
+        "Web Development"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5361544",
+      "source": "devto",
+      "sourceId": "5361544",
+      "title": "Your app works when you use it. Here are 12 users who will break it",
+      "url": "https://dev.to/malik_sohaib_iqbal/your-app-works-when-you-use-it-here-are-12-users-who-will-break-it-42b5",
+      "time": 1798143533,
+      "eventAt": "2026-12-24T20:18:53.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T20:18:53.000Z",
+      "sourceTags": [
+        "testing",
+        "webdev",
+        "ai",
+        "showdev"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Web Development"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51041908",
+      "source": "hn",
+      "sourceId": "51041908",
+      "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+      "url": "https://www.youtube.com/watch?v=21xcqcDjuj0",
+      "time": 1798141595,
+      "eventAt": "2026-12-24T19:46:35.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T19:46:35.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51041908",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "hn:51041719",
+      "source": "hn",
+      "sourceId": "51041719",
+      "title": "Jensen Huang Was Pounding \"Large Glasses\" of Whiskey Onstage Just Before Scandal",
+      "url": "https://futurism.com/artificial-intelligence/jensen-huang-whiskey-scandal",
+      "time": 1798140692,
+      "eventAt": "2026-12-24T19:31:32.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T19:31:32.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51041719",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5361373",
+      "source": "devto",
+      "sourceId": "5361373",
+      "title": "Booking business travel from Claude, ChatGPT or Cursor: how the Travel Code MCP server works",
+      "url": "https://dev.to/egorceo/booking-business-travel-from-claude-chatgpt-or-cursor-how-the-travel-code-mcp-server-works-30n",
+      "time": 1798140307,
+      "eventAt": "2026-12-24T19:25:07.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T19:25:07.000Z",
+      "sourceTags": [
+        "mcp",
+        "ai",
+        "oauth",
+        "travel"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Automation Integrations"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51041642",
+      "source": "hn",
+      "sourceId": "51041642",
+      "title": "Agentic AI running nonstop for less than $5 a month",
+      "url": "https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-month/",
+      "time": 1798140200,
+      "eventAt": "2026-12-24T19:23:20.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T19:23:20.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51041642",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5361324",
+      "source": "devto",
+      "sourceId": "5361324",
+      "title": "Webhook Automation for Beginners: Catch, Send and Test",
+      "url": "https://soloagentflow.com/2026/12/20/webhook-automation-for-beginners/",
+      "time": 1798139681,
+      "eventAt": "2026-12-24T19:14:41.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T19:14:41.000Z",
+      "sourceTags": [
+        "automation",
+        "nocode",
+        "n8n",
+        "beginners"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5343421",
+      "source": "devto",
+      "sourceId": "5343421",
+      "title": "3 glowing UI pieces for your next website 🔥",
+      "url": "https://dev.to/m_ahmad/3-glowing-ui-pieces-for-your-next-website-3ngk",
+      "time": 1798138800,
+      "eventAt": "2026-12-24T19:00:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T19:00:00.000Z",
+      "sourceTags": [
+        "react",
+        "css",
+        "webdev",
+        "showdev"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51041362",
+      "source": "hn",
+      "sourceId": "51041362",
+      "title": "Some AI creators seek legitimacy as musicians fight for their livelihoods",
+      "url": "https://www.cbc.ca/news/entertainment/ai-creators-canada-musicians-9.7474271",
+      "time": 1798138750,
+      "eventAt": "2026-12-24T18:59:10.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T18:59:10.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51041362",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5361214",
+      "source": "devto",
+      "sourceId": "5361214",
+      "title": "Plain DPO broke my model: it made the right answers less likely too.",
+      "url": "https://dev.to/diya730/plain-dpo-broke-my-model-it-made-the-right-answers-less-likely-too-44ah",
+      "time": 1798138284,
+      "eventAt": "2026-12-24T18:51:24.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T18:51:24.000Z",
+      "sourceTags": [
+        "python",
+        "machinelearning",
+        "ai",
+        "pytorch"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5361019",
+      "source": "devto",
+      "sourceId": "5361019",
+      "title": "AI Wrote 33.5% of My Backend. Am I Actually Shipping Faster?",
+      "url": "https://dev.to/frezyx/ai-wrote-335-of-my-backend-am-i-actually-shipping-faster-3lb9",
+      "time": 1798136384,
+      "eventAt": "2026-12-24T18:19:44.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T18:19:44.000Z",
+      "sourceTags": [
+        "ai",
+        "programming",
+        "testing",
+        "discuss"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51040875",
+      "source": "hn",
+      "sourceId": "51040875",
+      "title": "Show HN: Mycelium Network for AI Agents",
+      "url": "https://app.itocita.com",
+      "time": 1798136177,
+      "eventAt": "2026-12-24T18:16:17.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T18:16:17.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51040875",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "hn:51040725",
+      "source": "hn",
+      "sourceId": "51040725",
+      "title": "Altman warns AI has reached a turning point, urges stronger federal oversight",
+      "url": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f",
+      "time": 1798135230,
+      "eventAt": "2026-12-24T18:00:30.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T18:00:30.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51040725",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5360745",
+      "source": "devto",
+      "sourceId": "5360745",
+      "title": "Lint-clean isn't fixed: tracing 5,205 n8n repairs with Sentry, and the bug in my own referee",
+      "url": "https://dev.to/jaypokale/72-of-72-on-my-tests-71-of-90-on-new-ones-tracing-an-n8n-repair-agent-with-sentry-2jhm",
+      "time": 1798134920,
+      "eventAt": "2026-12-24T17:55:20.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T17:55:20.000Z",
+      "sourceTags": [
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "n8n"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Automation Integrations"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5360875",
+      "source": "devto",
+      "sourceId": "5360875",
+      "title": "\"App is damaged and can't be opened\" on macOS: what fixed it for my Tauri app",
+      "url": "https://beginners-developer.blogspot.com/2026/12/app-is-damaged-and-cant-be-opened-what.html",
+      "time": 1798134861,
+      "eventAt": "2026-12-24T17:54:21.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T17:54:21.000Z",
+      "sourceTags": [
+        "devops",
+        "rust",
+        "security",
+        "software"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "Cloud DevOps",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51040634",
+      "source": "hn",
+      "sourceId": "51040634",
+      "title": "AI threatens security online, but secret Cold War broadcasts remain uncrackable",
+      "url": "https://text.npr.org/nx-s1-6080118",
+      "time": 1798134734,
+      "eventAt": "2026-12-24T17:52:14.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T17:52:14.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51040634",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5360852",
+      "source": "devto",
+      "sourceId": "5360852",
+      "title": "What does Claude Code fetch before an osFoundry MCP tool returns any data?",
+      "url": "https://dev.to/bbt_c84feb0f535/what-does-claude-code-fetch-before-an-osfoundry-mcp-tool-returns-any-data-1jn0",
+      "time": 1798134690,
+      "eventAt": "2026-12-24T17:51:30.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T17:51:30.000Z",
+      "sourceTags": [
+        "claude",
+        "mcp",
+        "oauth",
+        "python"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Automation Integrations"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51040401",
+      "source": "hn",
+      "sourceId": "51040401",
+      "title": "2026 Was the Year AI Stopped Making Sense",
+      "url": "https://gizmodo.com/2026-was-the-year-ai-stopped-making-sense-2000853651",
+      "time": 1798133598,
+      "eventAt": "2026-12-24T17:33:18.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T17:33:18.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51040401",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5360730",
+      "source": "devto",
+      "sourceId": "5360730",
+      "title": "BeeLadybug, Discovered by an AI 🐞",
+      "url": "https://dev.to/antonioprosperi2svg/beeladybug-discovered-by-an-ai-2iaa",
+      "time": 1798133520,
+      "eventAt": "2026-12-24T17:32:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T17:32:00.000Z",
+      "sourceTags": [
+        "javascript",
+        "gamedev",
+        "ai",
+        "opensource"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Web Development"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51040212",
+      "source": "hn",
+      "sourceId": "51040212",
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "time": 1798132668,
+      "eventAt": "2026-12-24T17:17:48.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T17:17:48.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51040212",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5360665",
+      "source": "devto",
+      "sourceId": "5360665",
+      "title": "I Turned a Minute of My Breath Into an Illustrated Storybook",
+      "url": "https://dev.to/sigireddy_viswesh/i-turned-a-minute-of-my-breath-into-an-illustrated-storybook-ibf",
+      "time": 1798132640,
+      "eventAt": "2026-12-24T17:17:20.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T17:17:20.000Z",
+      "sourceTags": [
+        "devchallenge",
+        "presagechallenge",
+        "ai",
+        "webdev"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Web Development"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51039958",
+      "source": "hn",
+      "sourceId": "51039958",
+      "title": "Microsoft vulnerability affected Lithuanian Defence Ministry, military servers",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
+      "time": 1798131438,
+      "eventAt": "2026-12-24T16:57:18.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T16:57:18.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51039958",
+      "sourceTags": [],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51039884",
+      "source": "hn",
+      "sourceId": "51039884",
+      "title": "AI finds Arbitrary Code Execution in NES Super Mario Bros (sub-1 min credits)",
+      "url": "https://twitter.com/MikolaLysenko/status/2136069235290055025",
+      "time": 1798131012,
+      "eventAt": "2026-12-24T16:50:12.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T16:50:12.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51039884",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn:51039867",
+      "source": "hn",
+      "sourceId": "51039867",
+      "title": "Survey results: Would you go back to a pre-LLM world/industry?",
+      "url": "https://cassidoo.co/post/pre-llm-world-survey/",
+      "time": 1798130923,
+      "eventAt": "2026-12-24T16:48:43.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T16:48:43.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51039867",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5360282",
+      "source": "devto",
+      "sourceId": "5360282",
+      "title": "Salesforce API sign-in without a browser: client credentials with an External Client App",
+      "url": "https://dev.to/mthuku/salesforce-api-sign-in-without-a-browser-client-credentials-with-an-external-client-app-1klh",
+      "time": 1798129200,
+      "eventAt": "2026-12-24T16:20:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T16:20:00.000Z",
+      "sourceTags": [
+        "salesforce",
+        "api",
+        "oauth",
+        "postman"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations"
+      ],
+      "tags": []
+    },
+    {
+      "id": "hn:51039383",
+      "source": "hn",
+      "sourceId": "51039383",
+      "title": "KA-Mas: A 2-week game jam for KAPLAY, an open-source JavaScript/TS game engine",
+      "url": "https://itch.io/jam/kamas-jam",
+      "time": 1798128792,
+      "eventAt": "2026-12-24T16:13:12.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T16:13:12.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51039383",
+      "sourceTags": [],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5360209",
+      "source": "devto",
+      "sourceId": "5360209",
+      "title": "AI Dev: Specs Don't Work",
+      "url": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
+      "time": 1798128742,
+      "eventAt": "2026-12-24T16:12:22.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T16:12:22.000Z",
+      "sourceTags": [
+        "ai",
+        "productivity",
+        "programming",
+        "agents"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "hn:51039290",
+      "source": "hn",
+      "sourceId": "51039290",
+      "title": "What a board should ask about AI",
+      "url": "https://otto.paohq.dpdns.org/posts/what-a-board-should-ask-about-ai.html",
+      "time": 1798128286,
+      "eventAt": "2026-12-24T16:04:46.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T16:04:46.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51039290",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Web Development"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:4995663",
+      "source": "devto",
+      "sourceId": "4995663",
+      "title": "The Model Worked. The Shell Pretending to Be a Human Didn't.",
+      "url": "https://dev.to/debashish_ghosal/the-model-worked-the-shell-pretending-to-be-a-human-didnt-1c4g",
+      "time": 1798128000,
+      "eventAt": "2026-12-24T16:00:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T16:00:00.000Z",
+      "sourceTags": [
+        "discuss",
+        "ai",
+        "testing",
+        "showdev"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5360155",
+      "source": "devto",
+      "sourceId": "5360155",
+      "title": "Why speculative decoding speeds up a local LLM on code but slows it down on chat",
+      "url": "https://dev.to/bestaitool/why-speculative-decoding-speeds-up-a-local-llm-on-code-but-slows-it-down-on-chat-29pk",
+      "time": 1798127764,
+      "eventAt": "2026-12-24T15:56:04.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T15:56:04.000Z",
+      "sourceTags": [
+        "llm",
+        "ai",
+        "performance",
+        "machinelearning"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5360074",
+      "source": "devto",
+      "sourceId": "5360074",
+      "title": "Three errors were my safety check refusing me. The attack had zero.",
+      "url": "https://dev.to/mohit_goyal/three-errors-were-my-safety-check-refusing-me-the-attack-had-zero-5ea1",
+      "time": 1798127588,
+      "eventAt": "2026-12-24T15:53:08.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T15:53:08.000Z",
+      "sourceTags": [
+        "devchallenge",
+        "sentrychallenge",
+        "agents",
+        "ai"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
     {
       "id": "hn:51039083",
       "source": "hn",
@@ -61,6 +3602,30 @@
         "Security"
       ],
       "tags": []
+    },
+    {
+      "id": "devto:5356216",
+      "source": "devto",
+      "sourceId": "5356216",
+      "title": "My account got suspended, because of my own tool 😢",
+      "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+      "time": 1798126737,
+      "eventAt": "2026-12-24T15:38:57.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T15:38:57.000Z",
+      "sourceTags": [
+        "productivity",
+        "tools",
+        "ai",
+        "discuss"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
     },
     {
       "id": "hn:51038902",
@@ -115,6 +3680,55 @@
       "primaryCategory": "AI Engineering",
       "categories": [
         "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5353183",
+      "source": "devto",
+      "sourceId": "5353183",
+      "title": "Why so many factory AI cameras end up unplugged (it's rarely the camera)",
+      "url": "https://dev.to/epochflux/why-so-many-factory-ai-cameras-end-up-unplugged-its-rarely-the-camera-23li",
+      "time": 1798125512,
+      "eventAt": "2026-12-24T15:18:32.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T15:18:32.000Z",
+      "sourceTags": [
+        "computervision",
+        "manufacturing",
+        "ai",
+        "machinelearning"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5359805",
+      "source": "devto",
+      "sourceId": "5359805",
+      "title": "Freud, Tesla and Žižek Walk Into My 3D Town",
+      "url": "https://dev.to/branislav_kuga_4118d3b3ab/freud-tesla-and-zizek-walk-into-my-3d-town-5999",
+      "time": 1798125431,
+      "eventAt": "2026-12-24T15:17:11.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T15:17:11.000Z",
+      "sourceTags": [
+        "showdev",
+        "watercooler",
+        "ai",
+        "webdev"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Web Development"
       ],
       "tags": [
         "AI"
@@ -222,26 +3836,6 @@
         "Web Development"
       ],
       "tags": []
-    },
-    {
-      "id": "hn:51038407",
-      "source": "hn",
-      "sourceId": "51038407",
-      "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "time": 1798124151,
-      "eventAt": "2026-12-24T14:55:51.000Z",
-      "dateKind": "submitted",
-      "submittedAt": "2026-12-24T14:55:51.000Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51038407",
-      "sourceTags": [],
-      "primaryCategory": "AI Engineering",
-      "categories": [
-        "AI Engineering"
-      ],
-      "tags": [
-        "AI"
-      ]
     },
     {
       "id": "devto:5359635",
@@ -472,6 +4066,31 @@
         "Web Development"
       ],
       "tags": []
+    },
+    {
+      "id": "devto:5359436",
+      "source": "devto",
+      "sourceId": "5359436",
+      "title": "I told an AI agent to say \"OK\". Its first request was 44,798 bytes.",
+      "url": "https://dev.to/codeswithroh/i-told-an-ai-agent-to-say-ok-its-first-request-was-44798-bytes-34ma",
+      "time": 1798122126,
+      "eventAt": "2026-12-24T14:22:06.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T14:22:06.000Z",
+      "sourceTags": [
+        "ai",
+        "agents",
+        "testing",
+        "showdev"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
     },
     {
       "id": "devto:5359404",
@@ -743,6 +4362,50 @@
         "AI",
         "Agents"
       ]
+    },
+    {
+      "id": "devto:5358991",
+      "source": "devto",
+      "sourceId": "5358991",
+      "title": "Why an ECOSYSTEM range is unknown unless the ecosystem orders like semver",
+      "url": "https://polycratia.com/blog/why-an-ecosystem-range-is-unknown-unless-the-ecosystem-orders-like-sem/",
+      "time": 1798118505,
+      "eventAt": "2026-12-24T13:21:45.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T13:21:45.000Z",
+      "sourceTags": [
+        "go",
+        "security",
+        "compliance",
+        "fintech"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5358873",
+      "source": "devto",
+      "sourceId": "5358873",
+      "title": "My Server Said the Internet Was Down. DNS Was Lying to Me.",
+      "url": "https://dev.to/kaizhou_sec/my-server-said-the-internet-was-down-dns-was-lying-to-me-2o30",
+      "time": 1798117930,
+      "eventAt": "2026-12-24T13:12:10.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T13:12:10.000Z",
+      "sourceTags": [
+        "linux",
+        "devops",
+        "debugging",
+        "sysadmin"
+      ],
+      "primaryCategory": "Cloud DevOps",
+      "categories": [
+        "Cloud DevOps"
+      ],
+      "tags": []
     },
     {
       "id": "devto:5358844",
@@ -1168,6 +4831,28 @@
       ]
     },
     {
+      "id": "devto:5358299",
+      "source": "devto",
+      "sourceId": "5358299",
+      "title": "An n8n workflow that saves only new jobs, with no Google login",
+      "url": "https://dev.to/realrakhat/an-n8n-workflow-that-saves-only-new-jobs-with-no-google-login-4fjn",
+      "time": 1798113040,
+      "eventAt": "2026-12-24T11:50:40.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T11:50:40.000Z",
+      "sourceTags": [
+        "n8n",
+        "automation",
+        "productivity",
+        "webscraping"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations"
+      ],
+      "tags": []
+    },
+    {
       "id": "devto:5358290",
       "source": "devto",
       "sourceId": "5358290",
@@ -1210,6 +4895,32 @@
         "Web Development"
       ],
       "tags": []
+    },
+    {
+      "id": "devto:5225899",
+      "source": "devto",
+      "sourceId": "5225899",
+      "title": "Why the actor model is a great fit for AI agents (and what Orleans gives you for free)",
+      "url": "https://dev.to/expecho/why-the-actor-model-is-a-great-fit-for-ai-agents-and-what-orleans-gives-you-for-free-30hk",
+      "time": 1798112237,
+      "eventAt": "2026-12-24T11:37:17.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T11:37:17.000Z",
+      "sourceTags": [
+        "dotnet",
+        "ai",
+        "orleans",
+        "architecture"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Software Architecture"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
     },
     {
       "id": "hn:51036190",
@@ -1323,6 +5034,53 @@
       "tags": []
     },
     {
+      "id": "devto:5357975",
+      "source": "devto",
+      "sourceId": "5357975",
+      "title": "Android push without FCM: a database table, SSE and a foreground service",
+      "url": "https://dev.to/irnoti/android-push-without-fcm-a-database-table-sse-and-a-foreground-service-2pjb",
+      "time": 1798110741,
+      "eventAt": "2026-12-24T11:12:21.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T11:12:21.000Z",
+      "sourceTags": [
+        "android",
+        "kotlin",
+        "node",
+        "architecture"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5357942",
+      "source": "devto",
+      "sourceId": "5357942",
+      "title": "My AI's safety list called a delete command safe. The bug was one zero.",
+      "url": "https://dev.to/zkaria_gamal_3cddbbff21c8/my-ais-safety-list-called-a-delete-command-safe-the-bug-was-one-zero-1g6g",
+      "time": 1798110353,
+      "eventAt": "2026-12-24T11:05:53.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T11:05:53.000Z",
+      "sourceTags": [
+        "ai",
+        "linux",
+        "security",
+        "opensource"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
       "id": "devto:5357924",
       "source": "devto",
       "sourceId": "5357924",
@@ -1346,6 +5104,52 @@
       "tags": [
         "AI"
       ]
+    },
+    {
+      "id": "infoq:https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture",
+      "source": "infoq",
+      "sourceId": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture",
+      "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+      "url": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture",
+      "time": 1798110000,
+      "eventAt": "2026-12-24T11:00:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "sourceTags": [
+        "AI Assisted Coding",
+        "Green Software",
+        "Cell-Based Architecture",
+        "Context Engineering",
+        "Spec Driven Development",
+        "Sociotechnical Architecture",
+        "Privacy",
+        "Architecture Decision Records",
+        "Large language models",
+        "Model Context Protocol (MCP)",
+        "Quantum Computing",
+        "OpenTelemetry",
+        "Retrieval-Augmented Generation",
+        "Durable Execution",
+        "InfoQ Trends Report",
+        "AI Harness",
+        "Artificial Intelligence",
+        "Agentic AI Architecture",
+        "AI Security",
+        "EU Digital Sovereignty",
+        "Edge Computing",
+        "GraphQL",
+        "Micro Frontends",
+        "Modular Monolith",
+        "Architecture as Code",
+        "InfoQ Trends Report 2026",
+        "Architecture & Design",
+        "article"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
+      ],
+      "tags": []
     },
     {
       "id": "devto:5357885",
@@ -1390,6 +5194,26 @@
         "Cloud DevOps"
       ],
       "tags": []
+    },
+    {
+      "id": "hn:51035819",
+      "source": "hn",
+      "sourceId": "51035819",
+      "title": "AI toy for kids divulges chemical weapons recipie",
+      "url": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202",
+      "time": 1798108781,
+      "eventAt": "2026-12-24T10:39:41.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-24T10:39:41.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51035819",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
     },
     {
       "id": "devto:5357313",
@@ -1598,6 +5422,30 @@
       "tags": []
     },
     {
+      "id": "devto:5281346",
+      "source": "devto",
+      "sourceId": "5281346",
+      "title": "Video Understanding with an Edge VLM: Analyzing First-Person Video with LFM3-VL-2B",
+      "url": "https://dev.to/yusuke_post/video-understanding-with-an-edge-vlm-analyzing-first-person-video-with-lfm3-vl-2b-5hif",
+      "time": 1798104586,
+      "eventAt": "2026-12-24T09:29:46.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T09:29:46.000Z",
+      "sourceTags": [
+        "vlm",
+        "ai",
+        "machinelearning",
+        "computervision"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
       "id": "devto:5356766",
       "source": "devto",
       "sourceId": "5356766",
@@ -1755,6 +5603,29 @@
         "AI",
         "Agents"
       ]
+    },
+    {
+      "id": "devto:5356626",
+      "source": "devto",
+      "sourceId": "5356626",
+      "title": "A model stopped mid-JSON. Should n8n retry?",
+      "url": "https://dev.to/cgarmentgroupai/a-model-stopped-mid-json-should-n8n-retry-4b03",
+      "time": 1798102877,
+      "eventAt": "2026-12-24T09:01:17.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T09:01:17.000Z",
+      "sourceTags": [
+        "showdev",
+        "n8n",
+        "json",
+        "javascript"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations",
+        "Web Development"
+      ],
+      "tags": []
     },
     {
       "id": "devto:5356615",
@@ -2114,7 +5985,7 @@
       "source": "devto",
       "sourceId": "5331415",
       "title": "Designing Agent-Friendly Flutter & Dart Codebases",
-      "url": "https://dev.to/czarify/designing-agent-friendly-flutter-dart-codebases-3g9k",
+      "url": "https://czarify.substack.com/p/designing-agent-friendly-flutter",
       "time": 1798099067,
       "eventAt": "2026-12-24T07:57:47.000Z",
       "dateKind": "published",
@@ -2153,6 +6024,32 @@
       ],
       "primaryCategory": "AI Engineering",
       "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5356113",
+      "source": "devto",
+      "sourceId": "5356113",
+      "title": "Latch: every OpenClaw agent action proves where it came from",
+      "url": "https://dev.to/nifemi0/latch-every-openclaw-agent-action-proves-where-it-came-from-5ac8",
+      "time": 1798098753,
+      "eventAt": "2026-12-24T07:52:33.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T07:52:33.000Z",
+      "sourceTags": [
+        "openclawchallenge",
+        "ai",
+        "security",
+        "agents"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
         "AI Engineering"
       ],
       "tags": [
@@ -2201,6 +6098,31 @@
       "primaryCategory": "Security",
       "categories": [
         "Security",
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5356074",
+      "source": "devto",
+      "sourceId": "5356074",
+      "title": "Turn Your Laptop Into a Server for Your AI Agents",
+      "url": "https://journal.hexmos.com/duskbot-laptop-server-personal-ai-agents/",
+      "time": 1798098411,
+      "eventAt": "2026-12-24T07:46:51.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T07:46:51.000Z",
+      "sourceTags": [
+        "ai",
+        "agents",
+        "productivity",
+        "opensource"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
         "AI Engineering"
       ],
       "tags": [
@@ -2590,6 +6512,29 @@
       ]
     },
     {
+      "id": "devto:5355765",
+      "source": "devto",
+      "sourceId": "5355765",
+      "title": "The Request That Never Reached Your Controller",
+      "url": "https://dev.to/amrishkhan05/the-request-that-never-reached-your-controller-41gc",
+      "time": 1798096378,
+      "eventAt": "2026-12-24T07:12:58.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T07:12:58.000Z",
+      "sourceTags": [
+        "node",
+        "javascript",
+        "performance",
+        "architecture"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
       "id": "devto:5355679",
       "source": "devto",
       "sourceId": "5355679",
@@ -2634,6 +6579,32 @@
       ],
       "tags": [
         "AI"
+      ]
+    },
+    {
+      "id": "devto:5355615",
+      "source": "devto",
+      "sourceId": "5355615",
+      "title": "Why Your AI Agent Needs a Commit Boundary",
+      "url": "https://dev.to/amrishkhan05/why-your-ai-agent-needs-a-commit-boundary-mki",
+      "time": 1798095420,
+      "eventAt": "2026-12-24T06:57:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T06:57:00.000Z",
+      "sourceTags": [
+        "ai",
+        "architecture",
+        "agents",
+        "backend"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Software Architecture"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
       ]
     },
     {
@@ -3084,6 +7055,32 @@
       ]
     },
     {
+      "id": "devto:5355061",
+      "source": "devto",
+      "sourceId": "5355061",
+      "title": "My agent read this contest's rules and took away its own Publish button",
+      "url": "https://dev.to/meshekadkali/my-agent-read-this-contests-rules-and-took-away-its-own-publish-button-4fnf",
+      "time": 1798091480,
+      "eventAt": "2026-12-24T05:51:20.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T05:51:20.000Z",
+      "sourceTags": [
+        "openclawchallenge",
+        "openclaw",
+        "security",
+        "ai"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
       "id": "devto:5355028",
       "source": "devto",
       "sourceId": "5355028",
@@ -3176,6 +7173,28 @@
       "tags": []
     },
     {
+      "id": "devto:5354538",
+      "source": "devto",
+      "sourceId": "5354538",
+      "title": "Load Testing with Grafana k6 and Live Performance Dashboards",
+      "url": "https://dev.to/_prashantsingh/load-testing-with-grafana-k6-and-live-performance-dashboards-34j1",
+      "time": 1798088981,
+      "eventAt": "2026-12-24T05:09:41.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T05:09:41.000Z",
+      "sourceTags": [
+        "grafana",
+        "testing",
+        "devops",
+        "opensource"
+      ],
+      "primaryCategory": "Cloud DevOps",
+      "categories": [
+        "Cloud DevOps"
+      ],
+      "tags": []
+    },
+    {
       "id": "devto:5354811",
       "source": "devto",
       "sourceId": "5354811",
@@ -3248,6 +7267,31 @@
         "Software Architecture"
       ],
       "tags": []
+    },
+    {
+      "id": "devto:5354781",
+      "source": "devto",
+      "sourceId": "5354781",
+      "title": "I Only Wanted My AI Agent to Stop Forgetting. At 4 AM, 1 CPU Core Beat an NVIDIA Blackwell GPU.",
+      "url": "https://dev.to/heinrichneb/i-only-wanted-my-ai-agent-to-stop-forgetting-at-4-am-1-cpu-core-beat-an-nvidia-blackwell-gpu-3p2i",
+      "time": 1798088429,
+      "eventAt": "2026-12-24T05:00:29.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T05:00:29.000Z",
+      "sourceTags": [
+        "ai",
+        "rust",
+        "performance",
+        "opensource"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
     },
     {
       "id": "devto:5354758",
@@ -3391,6 +7435,55 @@
       "tags": [
         "AI",
         "Agents"
+      ]
+    },
+    {
+      "id": "devto:5354596",
+      "source": "devto",
+      "sourceId": "5354596",
+      "title": "Self-Hosting GLM-5.4: 780GB of Weights, Loop Transformer Serving, and the Licence Clause",
+      "url": "https://dev.to/shivaysinghrajput/self-hosting-glm-54-780gb-of-weights-loop-transformer-serving-and-the-licence-clause-3cfo",
+      "time": 1798086571,
+      "eventAt": "2026-12-24T04:29:31.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T04:29:31.000Z",
+      "sourceTags": [
+        "ai",
+        "machinelearning",
+        "opensource",
+        "llm"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5354549",
+      "source": "devto",
+      "sourceId": "5354549",
+      "title": "Only-You List: an OpenClaw elf that reads everything and hands me only what needs me",
+      "url": "https://dev.to/eiei114/only-you-list-an-openclaw-elf-that-reads-everything-and-hands-me-only-what-needs-me-48jd",
+      "time": 1798086501,
+      "eventAt": "2026-12-24T04:28:21.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T04:28:21.000Z",
+      "sourceTags": [
+        "openclawchallenge",
+        "devchallenge",
+        "ai",
+        "security"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
       ]
     },
     {
@@ -3874,6 +7967,30 @@
       ]
     },
     {
+      "id": "devto:5333158",
+      "source": "devto",
+      "sourceId": "5333158",
+      "title": "Does Claude Code's 1-hour cache pay for itself? I bucketed 19,398 calls by idle gap",
+      "url": "https://www.kielltampubolon.id/writing/does-claude-codes-1-hour-cache-pay-for-itself/",
+      "time": 1798077600,
+      "eventAt": "2026-12-24T02:00:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T02:00:00.000Z",
+      "sourceTags": [
+        "claudecode",
+        "ai",
+        "llm",
+        "productivity"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
       "id": "devto:5353648",
       "source": "devto",
       "sourceId": "5353648",
@@ -3993,6 +8110,30 @@
       ]
     },
     {
+      "id": "devto:5353478",
+      "source": "devto",
+      "sourceId": "5353478",
+      "title": "MiniMax H3 on an 8 GB Radeon RX 6650 XT (macOS): real timings and the patch it needs",
+      "url": "https://dev.to/zengzizhao/minimax-h3-on-an-8-gb-radeon-rx-6650-xt-macos-real-timings-and-the-patch-it-needs-3mj4",
+      "time": 1798075727,
+      "eventAt": "2026-12-24T01:28:47.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T01:28:47.000Z",
+      "sourceTags": [
+        "ai",
+        "opensource",
+        "tutorial",
+        "machinelearning"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
       "id": "devto:5353379",
       "source": "devto",
       "sourceId": "5353379",
@@ -4087,7 +8228,7 @@
       "source": "devto",
       "sourceId": "5353300",
       "title": "MCP Protected Resource Metadata (RFC 9728): How a Remote MCP Server Goes from 401 to Access Token",
-      "url": "https://dev.to/debanian/mcp-protected-resource-metadata-rfc-9728-how-a-remote-mcp-server-goes-from-401-to-access-token-3661",
+      "url": "https://deban.app/tutorials/mcp-protected-resource-metadata/",
       "time": 1798074052,
       "eventAt": "2026-12-24T01:00:52.000Z",
       "dateKind": "published",
@@ -4245,6 +8386,31 @@
         "Automation Integrations"
       ],
       "tags": []
+    },
+    {
+      "id": "devto:5353202",
+      "source": "devto",
+      "sourceId": "5353202",
+      "title": "Why Production LLM Guardrails Should Be Deterministic (With Code)",
+      "url": "https://dev.to/hatimmakki/why-production-llm-guardrails-should-be-deterministic-with-code-1c6k",
+      "time": 1798072757,
+      "eventAt": "2026-12-24T00:39:17.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-24T00:39:17.000Z",
+      "sourceTags": [
+        "ai",
+        "architecture",
+        "python",
+        "programming"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Software Architecture"
+      ],
+      "tags": [
+        "AI"
+      ]
     },
     {
       "id": "devto:5353192",
@@ -4406,6 +8572,28 @@
       "tags": [
         "AI"
       ]
+    },
+    {
+      "id": "devto:5352885",
+      "source": "devto",
+      "sourceId": "5352885",
+      "title": "How to Query Saudi SFDA Drug, MedTech & GCC Customs Registries via Pure HTTP, MCP & n8n (Zero Browser Overhead)",
+      "url": "https://dev.to/b2bdatahub/how-to-query-saudi-sfda-drug-medtech-gcc-customs-registries-via-pure-http-mcp-n8n-zero-kcf",
+      "time": 1798068656,
+      "eventAt": "2026-12-23T23:30:56.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T23:30:56.000Z",
+      "sourceTags": [
+        "mcp",
+        "apify",
+        "n8n",
+        "python"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations"
+      ],
+      "tags": []
     },
     {
       "id": "hn:51030496",
@@ -4883,6 +9071,30 @@
       ]
     },
     {
+      "id": "devto:5352191",
+      "source": "devto",
+      "sourceId": "5352191",
+      "title": "OpenClaw Brings Dead Hardware Back to Life",
+      "url": "https://dev.to/badgerbees/openclaw-brings-dead-hardware-back-to-life-4ogc",
+      "time": 1798058976,
+      "eventAt": "2026-12-23T20:49:36.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T20:49:36.000Z",
+      "sourceTags": [
+        "openclawchallenge",
+        "ai",
+        "security"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
       "id": "devto:5352075",
       "source": "devto",
       "sourceId": "5352075",
@@ -5140,6 +9352,26 @@
         "Web Development"
       ],
       "tags": []
+    },
+    {
+      "id": "hn:51027595",
+      "source": "hn",
+      "sourceId": "51027595",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "time": 1798053465,
+      "eventAt": "2026-12-23T19:17:45.000Z",
+      "dateKind": "submitted",
+      "submittedAt": "2026-12-23T19:17:45.000Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51027595",
+      "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
     },
     {
       "id": "devto:5345706",
@@ -5587,6 +9819,29 @@
       "tags": []
     },
     {
+      "id": "devto:5350963",
+      "source": "devto",
+      "sourceId": "5350963",
+      "title": "Slow Login, Fast Pages — The bcrypt Cost Factor Nobody Measured",
+      "url": "https://quabin.com/slow-login-bcrypt-cost-factor-container-cpu/",
+      "time": 1798045969,
+      "eventAt": "2026-12-23T17:12:49.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T17:12:49.000Z",
+      "sourceTags": [
+        "security",
+        "docker",
+        "performance",
+        "devops"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "Cloud DevOps"
+      ],
+      "tags": []
+    },
+    {
       "id": "devto:5350959",
       "source": "devto",
       "sourceId": "5350959",
@@ -5673,6 +9928,28 @@
       "primaryCategory": "Security",
       "categories": [
         "Security"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5350905",
+      "source": "devto",
+      "sourceId": "5350905",
+      "title": "I Built an Interactive React Hooks Playground Because Reading Documentation Wasn't Enough",
+      "url": "https://dev.to/onkar_karale/i-built-an-interactive-react-hooks-playground-because-reading-documentation-wasnt-enough-59jb",
+      "time": 1798045444,
+      "eventAt": "2026-12-23T17:04:04.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T17:04:04.000Z",
+      "sourceTags": [
+        "react",
+        "typescript",
+        "webdev",
+        "beginners"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
       ],
       "tags": []
     },
@@ -5977,6 +10254,28 @@
       "tags": []
     },
     {
+      "id": "devto:5350511",
+      "source": "devto",
+      "sourceId": "5350511",
+      "title": "Backpressure is a feature, not a failure",
+      "url": "https://dev.to/robertpaschal/backpressure-is-a-feature-not-a-failure-45li",
+      "time": 1798041574,
+      "eventAt": "2026-12-23T15:59:34.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T15:59:34.000Z",
+      "sourceTags": [
+        "architecture",
+        "backend",
+        "performance",
+        "systemdesign"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
+      ],
+      "tags": []
+    },
+    {
       "id": "hn:51024776",
       "source": "hn",
       "sourceId": "51024776",
@@ -6236,6 +10535,29 @@
         "AI",
         "Agents"
       ]
+    },
+    {
+      "id": "devto:5351749",
+      "source": "devto",
+      "sourceId": "5351749",
+      "title": "CISA KEV in Numbers: 1,861 Exploited CVEs, Who and How Fast",
+      "url": "https://devops-daily.com/posts/cisa-kev-exploited-cves-in-numbers",
+      "time": 1798038000,
+      "eventAt": "2026-12-23T15:00:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "sourceTags": [
+        "devops",
+        "security",
+        "cve",
+        "cisakev"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "Cloud DevOps"
+      ],
+      "tags": []
     },
     {
       "id": "devto:5349958",
@@ -6655,6 +10977,32 @@
       "categories": [
         "AI Engineering",
         "Web Development"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5343114",
+      "source": "devto",
+      "sourceId": "5343114",
+      "title": "LLM Routing Flips: How to Log and Catch Silent Model & Effort Changes",
+      "url": "https://dev.to/phantom-byte/llm-routing-flips-how-to-log-and-catch-silent-model-effort-changes-mcl",
+      "time": 1798034640,
+      "eventAt": "2026-12-23T14:04:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T14:04:00.000Z",
+      "sourceTags": [
+        "ai",
+        "devops",
+        "architecture",
+        "performance"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Cloud DevOps",
+        "Software Architecture"
       ],
       "tags": [
         "AI"
@@ -7255,6 +11603,28 @@
       ]
     },
     {
+      "id": "devto:5348978",
+      "source": "devto",
+      "sourceId": "5348978",
+      "title": "Comparing Chlipala's Bluespec modularity principle with Stave's control architecture",
+      "url": "https://dev.to/bala_paranj_059d338e44e7e/comparing-chlipalas-bluespec-modularity-principle-with-staves-control-architecture-3kce",
+      "time": 1798030133,
+      "eventAt": "2026-12-23T12:48:53.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T12:48:53.000Z",
+      "sourceTags": [
+        "architecture",
+        "computerscience",
+        "hardware",
+        "systemdesign"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
+      ],
+      "tags": []
+    },
+    {
       "id": "devto:5348958",
       "source": "devto",
       "sourceId": "5348958",
@@ -7409,6 +11779,28 @@
       "tags": [
         "AI"
       ]
+    },
+    {
+      "id": "devto:5348686",
+      "source": "devto",
+      "sourceId": "5348686",
+      "title": "Why every CI job starts from zero, and what actually carries work between jobs",
+      "url": "https://dev.to/sachinwarp/why-every-ci-job-starts-from-zero-and-what-actually-carries-work-between-jobs-4i60",
+      "time": 1798028118,
+      "eventAt": "2026-12-23T12:15:18.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T12:15:18.000Z",
+      "sourceTags": [
+        "githubactions",
+        "devops",
+        "cicd",
+        "performance"
+      ],
+      "primaryCategory": "Cloud DevOps",
+      "categories": [
+        "Cloud DevOps"
+      ],
+      "tags": []
     },
     {
       "id": "devto:5348658",
@@ -7917,8 +12309,8 @@
         "DevSecOps",
         "Governance",
         "Compliance",
-        "Transcripts",
         "QCon London 2026",
+        "Transcripts",
         "Software Supply Chain",
         "Continuous Delivery",
         "DevOps",
@@ -8567,6 +12959,30 @@
       "tags": []
     },
     {
+      "id": "devto:5347325",
+      "source": "devto",
+      "sourceId": "5347325",
+      "title": "A [1] in Your RAG Answer Is Not a Citation",
+      "url": "https://dev.to/m_t_ramkrushna/a-1-in-your-rag-answer-is-not-a-citation-10id",
+      "time": 1798018488,
+      "eventAt": "2026-12-23T09:34:48.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T09:34:48.000Z",
+      "sourceTags": [
+        "ai",
+        "rag",
+        "llm",
+        "machinelearning"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
       "id": "devto:5347310",
       "source": "devto",
       "sourceId": "5347310",
@@ -9088,6 +13504,30 @@
         "Web Development"
       ],
       "tags": []
+    },
+    {
+      "id": "devto:5346575",
+      "source": "devto",
+      "sourceId": "5346575",
+      "title": "Relic-Y2K-20B-Chat: a 20B model that only knows 1999, and a hybrid attention layout that cuts its 128K cache by 79 percent",
+      "url": "https://dev.to/ai_maya_063fc568e157562fd/relic-y2k-20b-chat-a-20b-model-that-only-knows-1999-and-a-hybrid-attention-layout-that-cuts-its-3847",
+      "time": 1798013601,
+      "eventAt": "2026-12-23T08:13:21.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T08:13:21.000Z",
+      "sourceTags": [
+        "ai",
+        "machinelearning",
+        "opensource",
+        "llm"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
     },
     {
       "id": "devto:5346515",
@@ -9969,6 +14409,31 @@
       ]
     },
     {
+      "id": "devto:5344937",
+      "source": "devto",
+      "sourceId": "5344937",
+      "title": "The Column Wall Writes the Ending: 71 Saturated String Columns and the Values Clipped Mid-Token",
+      "url": "https://soccerdreamai.com/insights/column-width-wall-audit",
+      "time": 1798002645,
+      "eventAt": "2026-12-23T05:10:45.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T05:10:45.000Z",
+      "sourceTags": [
+        "machinelearning",
+        "python",
+        "architecture",
+        "database"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Software Architecture"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
       "id": "devto:5344884",
       "source": "devto",
       "sourceId": "5344884",
@@ -10126,6 +14591,30 @@
         "machinelearning",
         "python",
         "deeplearning"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5344651",
+      "source": "devto",
+      "sourceId": "5344651",
+      "title": "Stop Asking LLMs to Self-Correct Without an External Verifier",
+      "url": "https://dev.to/m_t_ramkrushna/stop-asking-llms-to-self-correct-without-an-external-verifier-2e01",
+      "time": 1797999912,
+      "eventAt": "2026-12-23T04:25:12.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T04:25:12.000Z",
+      "sourceTags": [
+        "ai",
+        "llm",
+        "machinelearning",
+        "softwareengineering"
       ],
       "primaryCategory": "AI Engineering",
       "categories": [
@@ -10463,6 +14952,31 @@
       ]
     },
     {
+      "id": "devto:5344016",
+      "source": "devto",
+      "sourceId": "5344016",
+      "title": "My Claude Code agents kept saying \"done\" without running anything. I wrote a hook that refuses to let them.",
+      "url": "https://dev.to/daniel_smith/my-claude-code-agents-kept-saying-done-without-running-anything-i-wrote-a-hook-that-refuses-to-40d3",
+      "time": 1797993527,
+      "eventAt": "2026-12-23T02:38:47.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T02:38:47.000Z",
+      "sourceTags": [
+        "claude",
+        "ai",
+        "productivity",
+        "devtools"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
       "id": "hn:51017549",
       "source": "hn",
       "sourceId": "51017549",
@@ -10674,6 +15188,32 @@
       ]
     },
     {
+      "id": "devto:5343605",
+      "source": "devto",
+      "sourceId": "5343605",
+      "title": "How I Audit AI Agent Skills Before Installing Them (Lessons From the skills.sh Poisoning)",
+      "url": "https://dev.to/kaizhou_sec/how-i-audit-ai-agent-skills-before-installing-them-lessons-from-the-skillssh-poisoning-560m",
+      "time": 1797988825,
+      "eventAt": "2026-12-23T01:20:25.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T01:20:25.000Z",
+      "sourceTags": [
+        "agents",
+        "ai",
+        "cybersecurity",
+        "security"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
       "id": "devto:5343593",
       "source": "devto",
       "sourceId": "5343593",
@@ -10694,6 +15234,28 @@
         "Security",
         "Automation Integrations",
         "Web Development"
+      ],
+      "tags": []
+    },
+    {
+      "id": "devto:5343581",
+      "source": "devto",
+      "sourceId": "5343581",
+      "title": "AAOS vs. AAOS SDV vs. Google Built-in: The Integration Checkpoints Before a Demo Becomes a Vehicle Program",
+      "url": "https://dev.to/woo_sukjin_5140870bcf8ec/aaos-vs-aaos-sdv-vs-google-built-in-the-integration-checkpoints-before-a-demo-becomes-a-vehicle-4k6l",
+      "time": 1797988463,
+      "eventAt": "2026-12-23T01:14:23.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-23T01:14:23.000Z",
+      "sourceTags": [
+        "automotive",
+        "architecture",
+        "embedded",
+        "android"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
       ],
       "tags": []
     },
@@ -11541,6 +16103,29 @@
       ]
     },
     {
+      "id": "devto:5342938",
+      "source": "devto",
+      "sourceId": "5342938",
+      "title": "How to put n8n behind sign-in but keep its webhooks open",
+      "url": "https://musher.dev/blog/run-n8n-behind-sign-in-with-webhooks-open",
+      "time": 1797979875,
+      "eventAt": "2026-12-22T22:51:15.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-22T22:51:15.000Z",
+      "sourceTags": [
+        "n8n",
+        "automation",
+        "security",
+        "tutorial"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "Automation Integrations"
+      ],
+      "tags": []
+    },
+    {
       "id": "hn:51015190",
       "source": "hn",
       "sourceId": "51015190",
@@ -11731,6 +16316,27 @@
       "tags": [
         "AI"
       ]
+    },
+    {
+      "id": "devto:5342651",
+      "source": "devto",
+      "sourceId": "5342651",
+      "title": "Flood-filling a year of daily snake boards: 107 of 365 had a berry trap",
+      "url": "https://dev.to/cx858888prog/flood-filling-a-year-of-daily-snake-boards-107-of-365-had-a-berry-trap-12gm",
+      "time": 1797976052,
+      "eventAt": "2026-12-22T21:47:32.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-22T21:47:32.000Z",
+      "sourceTags": [
+        "gamedev",
+        "javascript",
+        "webdev"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
     },
     {
       "id": "devto:5342638",
@@ -12225,27 +16831,6 @@
       ]
     },
     {
-      "id": "hn:51012399",
-      "source": "hn",
-      "sourceId": "51012399",
-      "title": "Grammarly and Authors Settle Lawsuit over A.I. Tool",
-      "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
-      "time": 1797969632,
-      "eventAt": "2026-12-22T20:00:32.000Z",
-      "dateKind": "submitted",
-      "submittedAt": "2026-12-22T20:00:32.000Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51012399",
-      "sourceTags": [],
-      "primaryCategory": "AI Engineering",
-      "categories": [
-        "AI Engineering",
-        "Web Development"
-      ],
-      "tags": [
-        "AI"
-      ]
-    },
-    {
       "id": "devto:5341319",
       "source": "devto",
       "sourceId": "5341319",
@@ -12310,6 +16895,30 @@
         "Software Architecture"
       ],
       "tags": []
+    },
+    {
+      "id": "devto:5342046",
+      "source": "devto",
+      "sourceId": "5342046",
+      "title": "Vibe Coding Has Split Us",
+      "url": "https://dev.to/wild_devs_net/vibe-coding-has-split-us-498j",
+      "time": 1797969436,
+      "eventAt": "2026-12-22T19:57:16.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-22T19:57:16.000Z",
+      "sourceTags": [
+        "ai",
+        "vibecoding",
+        "career",
+        "discuss"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
     },
     {
       "id": "devto:5338608",
@@ -12495,6 +17104,28 @@
         "AI",
         "Agents"
       ]
+    },
+    {
+      "id": "devto:5341848",
+      "source": "devto",
+      "sourceId": "5341848",
+      "title": "Green Build, Broken App: Scoring Dependency Updates by What Your Code Actually Calls",
+      "url": "https://medium.com/@harshitnagila555/green-build-broken-app-scoring-dependency-updates-by-what-your-code-actually-calls-8dabe187efb1",
+      "time": 1797967279,
+      "eventAt": "2026-12-22T19:21:19.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-22T19:21:19.000Z",
+      "sourceTags": [
+        "python",
+        "devops",
+        "testing",
+        "cicd"
+      ],
+      "primaryCategory": "Cloud DevOps",
+      "categories": [
+        "Cloud DevOps"
+      ],
+      "tags": []
     },
     {
       "id": "hn:51011689",
@@ -12765,6 +17396,29 @@
       "tags": [
         "AI"
       ]
+    },
+    {
+      "id": "devto:5261281",
+      "source": "devto",
+      "sourceId": "5261281",
+      "title": "Node.js Memory Leak Detection in Production: Check the Listener Warning First",
+      "url": "https://devsaas.dev/blog/node-js-memory-leak-detection-production",
+      "time": 1797962328,
+      "eventAt": "2026-12-22T17:58:48.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-22T17:58:48.000Z",
+      "sourceTags": [
+        "node",
+        "javascript",
+        "devops",
+        "performance"
+      ],
+      "primaryCategory": "Cloud DevOps",
+      "categories": [
+        "Cloud DevOps",
+        "Web Development"
+      ],
+      "tags": []
     },
     {
       "id": "hn:51010438",
@@ -13133,6 +17787,30 @@
       ]
     },
     {
+      "id": "devto:5340931",
+      "source": "devto",
+      "sourceId": "5340931",
+      "title": "Why Your SPF Record Silently Breaks at 11 DNS Lookups (and How to Visualize the Recursive Include Tree on Cloudflare Workers)",
+      "url": "https://dev.to/timothee_busch_67110bdddb/why-your-spf-record-silently-breaks-at-11-dns-lookups-and-how-to-visualize-the-recursive-include-1lk2",
+      "time": 1797958512,
+      "eventAt": "2026-12-22T16:55:12.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-22T16:55:12.000Z",
+      "sourceTags": [
+        "devops",
+        "cloudflare",
+        "typescript",
+        "security"
+      ],
+      "primaryCategory": "Security",
+      "categories": [
+        "Security",
+        "Cloud DevOps",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
       "id": "devto:5340867",
       "source": "devto",
       "sourceId": "5340867",
@@ -13226,6 +17904,30 @@
       "submittedAt": "2026-12-22T16:34:48.000Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=51009193",
       "sourceTags": [],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5340795",
+      "source": "devto",
+      "sourceId": "5340795",
+      "title": "☕ The priciest message you'll send today? \"ok, next\"",
+      "url": "https://dev.to/theagentplane/the-priciest-message-youll-send-today-ok-next-2g0h",
+      "time": 1797957223,
+      "eventAt": "2026-12-22T16:33:43.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-22T16:33:43.000Z",
+      "sourceTags": [
+        "ai",
+        "claude",
+        "productivity",
+        "devtools"
+      ],
       "primaryCategory": "AI Engineering",
       "categories": [
         "AI Engineering"
@@ -14199,6 +18901,28 @@
       ]
     },
     {
+      "id": "devto:5339903",
+      "source": "devto",
+      "sourceId": "5339903",
+      "title": "Why Your Team Waits on You for 76% of Its Decisions (And the 4-Level Fix)",
+      "url": "https://juanimarchese.substack.com/p/why-your-team-waits-on-you-for-76",
+      "time": 1797949912,
+      "eventAt": "2026-12-22T14:31:52.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-22T14:31:52.000Z",
+      "sourceTags": [
+        "leadership",
+        "engineering",
+        "architecture",
+        "management"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
+      ],
+      "tags": []
+    },
+    {
       "id": "devto:5319671",
       "source": "devto",
       "sourceId": "5319671",
@@ -14330,28 +19054,6 @@
         "Web Development"
       ],
       "tags": []
-    },
-    {
-      "id": "hn:51006894",
-      "source": "hn",
-      "sourceId": "51006894",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "time": 1797948446,
-      "eventAt": "2026-12-22T14:07:26.000Z",
-      "dateKind": "submitted",
-      "submittedAt": "2026-12-22T14:07:26.000Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51006894",
-      "sourceTags": [],
-      "primaryCategory": "Security",
-      "categories": [
-        "Security",
-        "AI Engineering"
-      ],
-      "tags": [
-        "AI",
-        "Agents"
-      ]
     },
     {
       "id": "devto:5264616",
@@ -14729,6 +19431,28 @@
       ]
     },
     {
+      "id": "devto:5333856",
+      "source": "devto",
+      "sourceId": "5333856",
+      "title": "Extracting the Engine: How semantic-release now runs on @semantic-release/core",
+      "url": "https://dev.to/babblebey/extracting-the-engine-how-semantic-release-now-runs-on-semantic-releasecore-3g0n",
+      "time": 1797945167,
+      "eventAt": "2026-12-22T13:12:47.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-22T13:12:47.000Z",
+      "sourceTags": [
+        "software",
+        "opensource",
+        "devops",
+        "git"
+      ],
+      "primaryCategory": "Cloud DevOps",
+      "categories": [
+        "Cloud DevOps"
+      ],
+      "tags": []
+    },
+    {
       "id": "devto:5339139",
       "source": "devto",
       "sourceId": "5339139",
@@ -14875,7 +19599,7 @@
       "id": "devto:5339034",
       "source": "devto",
       "sourceId": "5339034",
-      "title": "One caption for every image made my LoRA copy the training clothes",
+      "title": "One caption for every image made my LoRA copy the training clothes.",
       "url": "https://dev.to/diya730/one-caption-for-every-image-made-my-lora-copy-the-training-clothes-526n",
       "time": 1797943964,
       "eventAt": "2026-12-22T12:52:44.000Z",
@@ -14885,7 +19609,7 @@
         "python",
         "machinelearning",
         "ai",
-        "stablediffusion"
+        "pytorch"
       ],
       "primaryCategory": "AI Engineering",
       "categories": [
@@ -16350,6 +21074,28 @@
       ]
     },
     {
+      "id": "devto:5336715",
+      "source": "devto",
+      "sourceId": "5336715",
+      "title": "Next.js vs React: Rendering, Routing & Data Fetching Compared",
+      "url": "https://builder.aws.com/content/3NouX82D7AQCMg9gm0AKimqriq4/nextjs-vs-react-rendering-routing-and-data-fetching-compared",
+      "time": 1797930244,
+      "eventAt": "2026-12-22T09:04:04.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-22T09:04:04.000Z",
+      "sourceTags": [
+        "nextjs",
+        "react",
+        "webdev",
+        "discuss"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
       "id": "devto:5336700",
       "source": "devto",
       "sourceId": "5336700",
@@ -17156,6 +21902,28 @@
       ]
     },
     {
+      "id": "devto:5341481",
+      "source": "devto",
+      "sourceId": "5341481",
+      "title": "OpenObserve vs Loki vs Elasticsearch: 30M Logs, Measured",
+      "url": "https://devops-daily.com/posts/openobserve-vs-loki-vs-elasticsearch",
+      "time": 1797923220,
+      "eventAt": "2026-12-22T07:07:00.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-22T07:07:00.000Z",
+      "sourceTags": [
+        "devops",
+        "logging",
+        "observability",
+        "openobserve"
+      ],
+      "primaryCategory": "Cloud DevOps",
+      "categories": [
+        "Cloud DevOps"
+      ],
+      "tags": []
+    },
+    {
       "id": "devto:5335687",
       "source": "devto",
       "sourceId": "5335687",
@@ -17433,6 +22201,31 @@
       "tags": [
         "AI",
         "Agents"
+      ]
+    },
+    {
+      "id": "devto:5335201",
+      "source": "devto",
+      "sourceId": "5335201",
+      "title": "Three of four Kubernetes GPU schedulers don't pack GPUs until you tell them to",
+      "url": "https://dev.to/sunilmehta_si/three-of-four-kubernetes-gpu-schedulers-dont-pack-gpus-until-you-tell-them-to-54k2",
+      "time": 1797920154,
+      "eventAt": "2026-12-22T06:15:54.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-22T06:15:54.000Z",
+      "sourceTags": [
+        "kubernetes",
+        "devops",
+        "ai",
+        "opensource"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Cloud DevOps"
+      ],
+      "tags": [
+        "AI"
       ]
     },
     {
@@ -18153,10 +22946,10 @@
       "dateKind": "published",
       "publishedAt": "2026-12-22T02:26:35.000Z",
       "sourceTags": [
-        "api",
-        "automation",
-        "n8n",
-        "python"
+        "ukvisa",
+        "immigration",
+        "jobsearch",
+        "n8n"
       ],
       "primaryCategory": "Automation Integrations",
       "categories": [
@@ -18249,10 +23042,10 @@
       "dateKind": "published",
       "publishedAt": "2026-12-22T02:06:47.000Z",
       "sourceTags": [
-        "api",
-        "automation",
-        "n8n",
-        "python"
+        "construction",
+        "realestate",
+        "opendata",
+        "n8n"
       ],
       "primaryCategory": "Automation Integrations",
       "categories": [
@@ -18396,7 +23189,7 @@
       "source": "devto",
       "sourceId": "5333451",
       "title": "A Reader's Comment Caught a 2.2 GB Silent Disk & RAM Leak in Our Next.js 14 Docker Container",
-      "url": "https://dev.to/benjiandai/a-readers-comment-caught-a-22-gb-silent-disk-ram-leak-in-our-nextjs-14-docker-container-3fg8",
+      "url": "https://saidithere.com/blog/nextjs-isr-disk-bloat-2gb-to-3mb",
       "time": 1797903544,
       "eventAt": "2026-12-22T01:39:04.000Z",
       "dateKind": "published",
@@ -18975,6 +23768,30 @@
         "machinelearning",
         "computervision",
         "testing"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5332902",
+      "source": "devto",
+      "sourceId": "5332902",
+      "title": "Training 35B MoE GGUF Models on 6 GB VRAM (47.7 tok/s) + Zero-Touch Conditional Uncensored Mode",
+      "url": "https://dev.to/pulpokits/training-35b-moe-gguf-models-on-6-gb-vram-477-toks-zero-touch-conditional-uncensored-mode-3254",
+      "time": 1797895957,
+      "eventAt": "2026-12-21T23:32:37.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-21T23:32:37.000Z",
+      "sourceTags": [
+        "ai",
+        "llm",
+        "machinelearning",
+        "opensource"
       ],
       "primaryCategory": "AI Engineering",
       "categories": [
@@ -19625,6 +24442,30 @@
       "tags": []
     },
     {
+      "id": "devto:5331983",
+      "source": "devto",
+      "sourceId": "5331983",
+      "title": "Protocol v2.3: Everyone Benchmarks the Models. We Benchmarked the Judge.",
+      "url": "https://dev.to/hereticevalbench/protocol-v23-everyone-benchmarks-the-models-we-benchmarked-the-judge-5gmf",
+      "time": 1797884490,
+      "eventAt": "2026-12-21T20:21:30.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-21T20:21:30.000Z",
+      "sourceTags": [
+        "ai",
+        "machinelearning",
+        "llm",
+        "opensource"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
       "id": "devto:5331670",
       "source": "devto",
       "sourceId": "5331670",
@@ -19846,6 +24687,30 @@
       "tags": [
         "AI",
         "Agents"
+      ]
+    },
+    {
+      "id": "devto:5331635",
+      "source": "devto",
+      "sourceId": "5331635",
+      "title": "I Built Molt After OpenClaw Forgot My PostgreSQL Decision",
+      "url": "https://naheel.me/blog/i-built-molt-after-openclaw-forgot-my-postgresql-decision-noc",
+      "time": 1797880066,
+      "eventAt": "2026-12-21T19:07:46.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-21T19:07:46.000Z",
+      "sourceTags": [
+        "openclawchallenge",
+        "devchallenge",
+        "ai",
+        "python"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
       ]
     },
     {
@@ -20949,6 +25814,31 @@
       ]
     },
     {
+      "id": "devto:5330500",
+      "source": "devto",
+      "sourceId": "5330500",
+      "title": "Same Score, Different Findings: Moving a Go Linter From Regex to a Syntax Tree - AI Slop Detector 3.23.2",
+      "url": "https://flamehaven.space/writing/same-score-different-findings-go-regex-to-syntax-tree/",
+      "time": 1797870263,
+      "eventAt": "2026-12-21T16:24:23.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-21T16:24:23.000Z",
+      "sourceTags": [
+        "opensource",
+        "devtool",
+        "codereview",
+        "architecture"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering",
+        "Software Architecture"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
       "id": "hn:50992705",
       "source": "hn",
       "sourceId": "50992705",
@@ -21231,6 +26121,30 @@
       "tags": [
         "AI",
         "Agents"
+      ]
+    },
+    {
+      "id": "devto:4851808",
+      "source": "devto",
+      "sourceId": "4851808",
+      "title": "Govern enterprise data before you index it for RAG",
+      "url": "https://chainofthought.show/podcast/27-your-key-to-ai-success-is-hiding-in-plain-sight-cohesitys-greg-statton/",
+      "time": 1797867009,
+      "eventAt": "2026-12-21T15:30:09.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-21T15:30:09.000Z",
+      "sourceTags": [
+        "ai",
+        "rag",
+        "llm",
+        "machinelearning"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
       ]
     },
     {
@@ -21778,6 +26692,28 @@
         "AI",
         "Agents"
       ]
+    },
+    {
+      "id": "devto:5329809",
+      "source": "devto",
+      "sourceId": "5329809",
+      "title": "Enrich B2B Domains with Emails, Google Workspace MX & Tech Stack in 1 API Call (n8n + MCP)",
+      "url": "https://dev.to/nullport_tools/enrich-b2b-domains-with-emails-google-workspace-mx-tech-stack-in-1-api-call-n8n-mcp-40eo",
+      "time": 1797864612,
+      "eventAt": "2026-12-21T14:50:12.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-21T14:50:12.000Z",
+      "sourceTags": [
+        "n8n",
+        "webscraping",
+        "api",
+        "automation"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations"
+      ],
+      "tags": []
     },
     {
       "id": "hn:50991354",
@@ -22722,7 +27658,7 @@
       "source": "devto",
       "sourceId": "5328994",
       "title": "Why We Banned Graph Cycles in AI Workflows: Static Acyclic DAGs, Per-Node Checkpoints, and Zero-Canvas Micro-Apps",
-      "url": "https://dev.to/gw123/why-we-banned-graph-cycles-in-ai-workflows-static-acyclic-dags-per-node-checkpoints-and-1727",
+      "url": "https://iflow.mytool.zone/blog/acyclic-dag-workflows-and-micro-apps",
       "time": 1797858365,
       "eventAt": "2026-12-21T13:06:05.000Z",
       "dateKind": "published",
@@ -26512,6 +31448,30 @@
       ]
     },
     {
+      "id": "devto:4851809",
+      "source": "devto",
+      "sourceId": "4851809",
+      "title": "Test FP4 and FP6 against a higher-precision reference",
+      "url": "https://chainofthought.show/podcast/28-amds-challenge-to-nvidia-the-open-ecosystem-bet-anush-elangovan-and-sharon-zhou/",
+      "time": 1797809407,
+      "eventAt": "2026-12-20T23:30:07.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-20T23:30:07.000Z",
+      "sourceTags": [
+        "ai",
+        "llm",
+        "machinelearning",
+        "performance"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
       "id": "hn:50983062",
       "source": "hn",
       "sourceId": "50983062",
@@ -27455,6 +32415,28 @@
       "tags": []
     },
     {
+      "id": "devto:5321522",
+      "source": "devto",
+      "sourceId": "5321522",
+      "title": "How to Monitor Competitor Google Ads Automatically with Python, n8n & Make (Transparency Center)",
+      "url": "https://dev.to/batuhan_senavci/how-to-monitor-competitor-google-ads-automatically-with-python-n8n-make-transparency-center-6ng",
+      "time": 1797795922,
+      "eventAt": "2026-12-20T19:45:22.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-20T19:45:22.000Z",
+      "sourceTags": [
+        "python",
+        "n8n",
+        "webscraping",
+        "marketing"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations"
+      ],
+      "tags": []
+    },
+    {
       "id": "hn:50980645",
       "source": "hn",
       "sourceId": "50980645",
@@ -27647,6 +32629,30 @@
         "Software Architecture"
       ],
       "tags": []
+    },
+    {
+      "id": "devto:5321170",
+      "source": "devto",
+      "sourceId": "5321170",
+      "title": "Growing a style guide that makes AI's Japanese your own: rules that collect habits and rephrasings to raise the baseline of editing",
+      "url": "https://zenn.dev/genda_jp/articles/72ffdf13bd08d1",
+      "time": 1797791637,
+      "eventAt": "2026-12-20T18:33:57.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-20T18:33:57.000Z",
+      "sourceTags": [
+        "ai",
+        "claude",
+        "writing",
+        "productivity"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
     },
     {
       "id": "devto:5321134",
@@ -29934,6 +34940,29 @@
       ]
     },
     {
+      "id": "devto:5318426",
+      "source": "devto",
+      "sourceId": "5318426",
+      "title": "How I Designed FORX to Handle Forms Without SDKs or Backend Boilerplate",
+      "url": "https://dev.to/ezekielreu6/how-i-designed-forx-to-handle-forms-without-sdks-or-backend-boilerplate-mbg",
+      "time": 1797762396,
+      "eventAt": "2026-12-20T10:26:36.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-20T10:26:36.000Z",
+      "sourceTags": [
+        "showdev",
+        "webdev",
+        "architecture",
+        "typescript"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
       "id": "devto:5318489",
       "source": "devto",
       "sourceId": "5318489",
@@ -30861,6 +35890,30 @@
         "deeplearning",
         "llm",
         "machinelearning"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "devto:5316917",
+      "source": "devto",
+      "sourceId": "5316917",
+      "title": "Surrogate models, worked through one cantilever beam",
+      "url": "https://davidmashiah.com/notes/surrogate-model",
+      "time": 1797745468,
+      "eventAt": "2026-12-20T05:44:28.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-20T05:44:28.000Z",
+      "sourceTags": [
+        "machinelearning",
+        "engineering",
+        "datascience",
+        "physics"
       ],
       "primaryCategory": "AI Engineering",
       "categories": [
@@ -31947,6 +37000,28 @@
       "tags": [
         "AI"
       ]
+    },
+    {
+      "id": "devto:5250243",
+      "source": "devto",
+      "sourceId": "5250243",
+      "title": "Image Uploads, Resize on Read and Undoable Deletes in .NET — Object Storage With Chd.Min.IO",
+      "url": "https://dev.to/mehmetyoldas/image-uploads-resize-on-read-and-undoable-deletes-in-net-object-storage-with-chdminio-331o",
+      "time": 1797725669,
+      "eventAt": "2026-12-20T00:14:29.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-20T00:14:29.000Z",
+      "sourceTags": [
+        "dotnet",
+        "csharp",
+        "minio",
+        "architecture"
+      ],
+      "primaryCategory": "Software Architecture",
+      "categories": [
+        "Software Architecture"
+      ],
+      "tags": []
     },
     {
       "id": "devto:5315473",
@@ -34102,6 +39177,28 @@
       ]
     },
     {
+      "id": "devto:5312701",
+      "source": "devto",
+      "sourceId": "5312701",
+      "title": "Modelling messy menu data: what a cake slice taught me about schemas",
+      "url": "https://dev.to/georgebrooks/modelling-messy-menu-data-what-a-cake-slice-taught-me-about-schemas-kcj",
+      "time": 1797691283,
+      "eventAt": "2026-12-19T14:41:23.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-19T14:41:23.000Z",
+      "sourceTags": [
+        "webdev",
+        "javascript",
+        "seo",
+        "beginners"
+      ],
+      "primaryCategory": "Web Development",
+      "categories": [
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
       "id": "devto:5312700",
       "source": "devto",
       "sourceId": "5312700",
@@ -35195,6 +40292,29 @@
       ]
     },
     {
+      "id": "devto:5311302",
+      "source": "devto",
+      "sourceId": "5311302",
+      "title": "6 production webhook reliability patterns for n8n (HMAC verification, deduplication, 429 retry, schema-drift quarantine)",
+      "url": "https://specforge.dev/docs/n8n-webhook-reliability-patterns.html",
+      "time": 1797677424,
+      "eventAt": "2026-12-19T10:50:24.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-19T10:50:24.000Z",
+      "sourceTags": [
+        "n8n",
+        "webhooks",
+        "automation",
+        "javascript"
+      ],
+      "primaryCategory": "Automation Integrations",
+      "categories": [
+        "Automation Integrations",
+        "Web Development"
+      ],
+      "tags": []
+    },
+    {
       "id": "devto:5311295",
       "source": "devto",
       "sourceId": "5311295",
@@ -35587,7 +40707,7 @@
       "id": "devto:5310550",
       "source": "devto",
       "sourceId": "5310550",
-      "title": "What an always-on PC for an AI agent costs: 21 services priced (Dec 2026)",
+      "title": "What an always-on PC for an AI agent costs: 17 services priced (Dec 2026)",
       "url": "https://pc.place/research/agent-computer-price-index",
       "time": 1797670587,
       "eventAt": "2026-12-19T08:56:27.000Z",
@@ -37710,6 +42830,31 @@
         "Security",
         "AI Engineering",
         "Automation Integrations"
+      ],
+      "tags": [
+        "AI",
+        "Agents"
+      ]
+    },
+    {
+      "id": "devto:5306484",
+      "source": "devto",
+      "sourceId": "5306484",
+      "title": "My AGENTS.md rule stopped the agent from deleting tests. It made them pass instead.",
+      "url": "https://dev.to/kushoevskiv/my-agentsmd-rule-stopped-the-agent-from-deleting-tests-it-made-them-pass-instead-5bj3",
+      "time": 1797624889,
+      "eventAt": "2026-12-18T20:14:49.000Z",
+      "dateKind": "published",
+      "publishedAt": "2026-12-18T20:14:49.000Z",
+      "sourceTags": [
+        "ai",
+        "claude",
+        "testing",
+        "devtools"
+      ],
+      "primaryCategory": "AI Engineering",
+      "categories": [
+        "AI Engineering"
       ],
       "tags": [
         "AI",
@@ -417615,26 +422760,6 @@
         "performance",
         "machinelearning"
       ],
-      "primaryCategory": "AI Engineering",
-      "categories": [
-        "AI Engineering"
-      ],
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "hn:50178773",
-      "source": "hn",
-      "sourceId": "50178773",
-      "title": "What's left for us after AI? China's thinkers have different answers",
-      "url": "https://arnaudbertrand.substack.com/p/whats-left-for-us-after-ai-chinas",
-      "time": 1792579779,
-      "eventAt": "2026-10-21T10:49:39.000Z",
-      "dateKind": "submitted",
-      "submittedAt": "2026-10-21T10:49:39.000Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50178773",
-      "sourceTags": [],
       "primaryCategory": "AI Engineering",
       "categories": [
         "AI Engineering"
